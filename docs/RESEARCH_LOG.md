@@ -196,3 +196,7 @@ See [audit/SC04ReplayProvenance.md](../audit/SC04-pinned/SC04ReplayProvenance.md
 The upstream archives and third-party source files are intentionally fetched from the authors' own publication endpoints rather than republished here. The local mathematics and Lean development used AI-assisted research and proof engineering. No external submission or acceptance is implied.
 
 **Last verified:** 2026-12-25.
+
+## 6. Structural decomposition (2026-12-25)
+
+See [structural research note](SC06StructuralDecompositionNotes.md). Repeated same-class XOR admits ordinary size 15k+3; a general fixed-arity Boolean composition admits size (9+6m)R+3; meet-closed classes admit exact d-point compression; ambient signed-meet covers yield a bounded prior; and strict covers require m*2^d >= n^d for the one-hot product class. Exact finite evidence separates common-factor and distinct-factor XOR at VC2. The universal structural decomposition remains open.

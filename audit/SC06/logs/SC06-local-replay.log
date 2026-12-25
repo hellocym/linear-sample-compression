@@ -286,3 +286,22 @@
  Quot.sound]
 'SampleCompression.SeedResearch.normal_prior_seed_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SampleCompression.SeedResearch.prior_seed_pool_iUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.xor_two_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.xor_vc_one_compressible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.boolean_composition_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.boolean_composition_compressible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.meetClosed_compressible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.signedMeetClosed_compressible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.prior_of_ambient_signedMeet_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.oneHot_shatters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.strict_oneHot_cover_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.strict_cover_unbounded_vc_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.oneHot_ambient_zero_prior' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -8,10 +8,17 @@ from trace_list_oracle import verify as verify_lists
 from proper_priority_oracle import verify as verify_proper
 from trace_priority_separation import main as verify_priority_orders
 from prior_density_oracle import verify as verify_prior
+from xor_factor_oracle import verify as verify_xor
+from same_xor_obstruction import verify as verify_same_xor
 
 ROOT = Path(__file__).resolve().parent.parent / "audit" / "SC06" / "certificates"
 
 CHECKS = {
+    "xor-vc2-n6.json": verify_xor,
+    "xor-vc2-n7.json": verify_xor,
+    "xor-vc2-n8.json": verify_xor,
+    "xor-vc2-distinct-gap.json": verify_xor,
+    "xor-vc2-same-unsat.json": verify_same_xor,
     "stars-v3-budget1-certificate.json": verify_certificate,
     "thresholds-n4-budget1-certificate.json": verify_certificate,
     "discrete-hardclass-budget2-sat.json": verify_certificate,

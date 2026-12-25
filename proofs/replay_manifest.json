@@ -52,7 +52,11 @@
     "proofs/SC06-seed-research/05-prior-law/SampleCompressionClonePrior.lean",
     "proofs/SC06-seed-research/05-prior-law/SampleCompressionBalancedClonePrior.lean",
     "proofs/SC06-seed-research/05-prior-law/SampleCompressionFreePriorGap.lean",
-    "proofs/SC06-seed-research/05-prior-law/SampleCompressionPriorUnion.lean"
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionPriorUnion.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionXorFactors.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionBooleanComposition.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionMeetCover.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionStrictMeetObstruction.lean"
   ],
   "sc05_prefix": [
     "proofs/SC01-model/SampleCompression.lean",

@@ -86,3 +86,7 @@ These are research-stage folders, not Lean module import namespaces. Use the roo
 - [SampleCompressionBalancedClonePrior.lean](SC06-seed-research/05-prior-law/SampleCompressionBalancedClonePrior.lean)
 - [SampleCompressionFreePriorGap.lean](SC06-seed-research/05-prior-law/SampleCompressionFreePriorGap.lean)
 - [SampleCompressionPriorUnion.lean](SC06-seed-research/05-prior-law/SampleCompressionPriorUnion.lean)
+- [SampleCompressionXorFactors.lean](SC06-seed-research/05-prior-law/SampleCompressionXorFactors.lean)
+- [SampleCompressionBooleanComposition.lean](SC06-seed-research/05-prior-law/SampleCompressionBooleanComposition.lean)
+- [SampleCompressionMeetCover.lean](SC06-seed-research/05-prior-law/SampleCompressionMeetCover.lean)
+- [SampleCompressionStrictMeetObstruction.lean](SC06-seed-research/05-prior-law/SampleCompressionStrictMeetObstruction.lean)

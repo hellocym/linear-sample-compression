@@ -30,6 +30,8 @@ SC04–05 是对已发布工作的复现与模型适配，不主张新颖性或�
 - [最新：先验与 KL 半径](docs/SC06PriorLawNotes.md)：如果固定种子先验的弱分布 KL 半径为 B 比特，则只需 ≤6B 个纠错点；给定 r 个种子点，无辅助信息压缩上界为 15(r+6B)+3。**一般线性先验构造尚未完成。**
 - [先验构造的新结果](docs/SC06PriorConstructionNotes.md)：克隆均匀先验反例、分组修复、六行 VC2 的一点评价零半径压缩与有限类混合。
 
+- [结构分解新一轮](docs/SC06StructuralDecompositionNotes.md)：同类异或线性压缩、固定元数布尔组合、交封闭精确压缩及两种分解障碍。
+
 [完整研究记录（定理声明、证书、来源）](docs/RESEARCH_LOG.md) · [全部 Lean 文件索引](proofs/README.md) · [有限实验与证书](experiments/README.md)
 
 ## 仓库目录 / Layout
