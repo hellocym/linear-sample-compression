@@ -1,0 +1,387 @@
+{
+  "kind": "small-pool-unsat-v1",
+  "n": 4,
+  "rows": [
+    3,
+    4,
+    9,
+    10,
+    12,
+    15
+  ],
+  "budget": 1,
+  "nodes": 78,
+  "tree": {
+    "sample": 6,
+    "children": [
+      {
+        "sample": 7,
+        "children": [
+          {
+            "sample": 26,
+            "children": [
+              {
+                "sample": 27,
+                "children": [
+                  {
+                    "sample": 14,
+                    "children": [
+                      {
+                        "sample": 13,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sample": 18,
+            "children": [
+              {
+                "sample": 31,
+                "children": [
+                  {
+                    "sample": 41,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample": 14,
+        "children": [
+          {
+            "sample": 27,
+            "children": [
+              {
+                "sample": 26,
+                "children": [
+                  {
+                    "sample": 7,
+                    "children": [
+                      {
+                        "sample": 11,
+                        "children": [
+                          {
+                            "sample": 21,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sample": 27,
+            "children": [
+              {
+                "sample": 41,
+                "children": [
+                  {
+                    "sample": 7,
+                    "children": [
+                      {
+                        "sample": 13,
+                        "children": []
+                      },
+                      {
+                        "sample": 39,
+                        "children": [
+                          {
+                            "sample": 48,
+                            "children": [
+                              {
+                                "sample": 11,
+                                "children": [
+                                  {
+                                    "sample": 15,
+                                    "children": [
+                                      {
+                                        "sample": 17,
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "sample": 41,
+                "children": [
+                  {
+                    "sample": 7,
+                    "children": [
+                      {
+                        "sample": 48,
+                        "children": [
+                          {
+                            "sample": 39,
+                            "children": [
+                              {
+                                "sample": 21,
+                                "children": [
+                                  {
+                                    "sample": 42,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "sample": 8,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample": 30,
+        "children": [
+          {
+            "sample": 7,
+            "children": [
+              {
+                "sample": 36,
+                "children": [
+                  {
+                    "sample": 14,
+                    "children": [
+                      {
+                        "sample": 27,
+                        "children": [
+                          {
+                            "sample": 47,
+                            "children": [
+                              {
+                                "sample": 21,
+                                "children": [
+                                  {
+                                    "sample": 33,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "sample": 27,
+                        "children": [
+                          {
+                            "sample": 29,
+                            "children": []
+                          },
+                          {
+                            "sample": 29,
+                            "children": [
+                              {
+                                "sample": 39,
+                                "children": [
+                                  {
+                                    "sample": 21,
+                                    "children": [
+                                      {
+                                        "sample": 42,
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "sample": 47,
+                                "children": [
+                                  {
+                                    "sample": 21,
+                                    "children": [
+                                      {
+                                        "sample": 33,
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "sample": 18,
+                "children": [
+                  {
+                    "sample": 31,
+                    "children": [
+                      {
+                        "sample": 54,
+                        "children": [
+                          {
+                            "sample": 39,
+                            "children": [
+                              {
+                                "sample": 21,
+                                "children": [
+                                  {
+                                    "sample": 42,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sample": 27,
+            "children": [
+              {
+                "sample": 5,
+                "children": [
+                  {
+                    "sample": 7,
+                    "children": [
+                      {
+                        "sample": 11,
+                        "children": [
+                          {
+                            "sample": 18,
+                            "children": [
+                              {
+                                "sample": 17,
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "sample": 7,
+                    "children": [
+                      {
+                        "sample": 11,
+                        "children": [
+                          {
+                            "sample": 18,
+                            "children": [
+                              {
+                                "sample": 17,
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "sample": 14,
+                "children": [
+                  {
+                    "sample": 31,
+                    "children": [
+                      {
+                        "sample": 7,
+                        "children": [
+                          {
+                            "sample": 5,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "sample": 17,
+                    "children": [
+                      {
+                        "sample": 31,
+                        "children": [
+                          {
+                            "sample": 7,
+                            "children": [
+                              {
+                                "sample": 36,
+                                "children": [
+                                  {
+                                    "sample": 29,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "sample": 31,
+                        "children": [
+                          {
+                            "sample": 7,
+                            "children": [
+                              {
+                                "sample": 39,
+                                "children": [
+                                  {
+                                    "sample": 40,
+                                    "children": [
+                                      {
+                                        "sample": 42,
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

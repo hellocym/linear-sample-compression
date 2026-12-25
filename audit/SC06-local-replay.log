@@ -167,3 +167,39 @@
 'SampleCompression.SeedResearch.linear_of_irredundant_selectable' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'SampleCompression.SeedResearch.weakLaw_small_pool_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.singleton_key_weak_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.two_key_weak_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.SmallObstruction.hardTree_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.SmallObstruction.hardClass_no_one_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.SmallObstruction.hardClass_vc_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.SmallObstruction.privateSample_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.SmallObstruction.hardClass_global_first_no_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.SmallObstruction.validTable_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.SmallObstruction.coverCheck_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.SmallObstruction.hardClass_has_two_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.productPool_is_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.product_weakLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.selectable_trace_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.product_vcAtMost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.product_shatters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.two_vcOne_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.SmallObstruction.hardClass_exact_selectable_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

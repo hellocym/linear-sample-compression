@@ -38,6 +38,11 @@ FILES = [
     "SampleCompressionReplicatedPrimalDualObstruction.lean",
     "SampleCompressionIrredundantTrace.lean",
     "SampleCompressionSelectablePullback.lean",
+    "SampleCompressionSmallPool.lean",
+    "SampleCompressionSmallBudgetObstruction.lean",
+    "SampleCompressionPriorityGap.lean",
+    "SampleCompressionProductTrace.lean",
+    "SampleCompressionSmallExactGap.lean",
 ]
 RENAMES = {"if_pos": "ite_eq_left", "if_neg": "ite_eq_right",
            "dif_pos": "dite_eq_left", "dif_neg": "dite_eq_right"}

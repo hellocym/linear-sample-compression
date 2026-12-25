@@ -101,6 +101,22 @@ python trace_feasibility.py --verify certificate.json
 The two positive finite instances do not imply a general bound or constitute a Lean proof of the open conjecture.
 
 
+### 3.5 Small-budget exact characterization, strict selector gap, and product closure
+
+- [SampleCompressionSmallPool.lean](SampleCompressionSmallPool.lean): for a pool of at most four candidates, a 3/4 pointwise weak law is equivalent to either an exact fitting row or four rows whose error sets are pairwise disjoint.
+- [SampleCompressionSmallBudgetObstruction.lean](SampleCompressionSmallBudgetObstruction.lean): a four-coordinate class with six rows (bitmasks 3, 4, 9, 10, 12, 15) has no selectable one-seed weak trace system. Its 78-node finite refutation is checked by a **proved-sound Lean checker** under kernel reduction, with no solver axiom.
+- [SampleCompressionPriorityGap.lean](SampleCompressionPriorityGap.lean) and [SampleCompressionSmallExactGap.lean](SampleCompressionSmallExactGap.lean): the same class has **exact VC dimension 2 and optimal selectable seed budget 2**. Every fixed global first-representative order nevertheless fails at budget 2. The per-key selector table is verified on all finite samples in Lean; the ordered failure has a direct proof using four private three-point samples. This separates the two formulations at a specified budget, not at all possible linear constants.
+- [SampleCompressionProductTrace.lean](SampleCompressionProductTrace.lean): independent products over disjoint coordinate domains preserve selectable weak trace with **additive seed budgets**. VC upper bounds also add, and shattered sets combine. In particular, independent products of two finite VC≤1 classes have an eight-point weak trace seed.
+
+The new [exact Boolean oracle](trace_discrete_oracle.py) for seed budgets 0–2 uses independently checkable finite UNSAT trees, rather than a floating solver certificate. [The six-row UNSAT tree](audit/discrete-n4-budget1-unsat.json), [two-seed SAT certificate](audit/discrete-hardclass-budget2-sat.json), [fixed-order exhaustive checker](trace_priority_separation.py), and [exact-fit table certificate](audit/priority-gap-exact-fit-certificate.json) are available. See [verified log](audit/SC06-discrete-search.log). The latter independently checks all 62 realizable partial samples and all 720 global orders.
+
+In the exploratory search, all 215 tested irredundant VC≤2 classes on three columns admitted budget 1. A four-column budget-1 obstruction was found as above. Among the tested VC≤2 classes with budget 2 on four, five, and six columns (74, 65, and 35 respectively), no obstruction was found. These latter runs are finite exploratory evidence only, not universal claims.
+
+### Next precise direction
+
+The strict separation suggests avoiding a single global priority order. Investigate fixed **lists** of representatives per trace cell, whose combined cardinality remains 2^{O(d)}, and sparse unions of weak-learner training sets. The existing weak-pool theorem permits exponentially many candidates in d; it is the number of retained sample points, not the number of representatives, that must be linear. A concrete outstanding problem is to choose O(d) points whose subsets support the needed pointwise weak law. The general linear conjecture remains open.
+
+
 ## 4. Reproduce / 复现
 
 ### Lean 4.36.0 local proof suite (SC01–03, SC05, SC06)

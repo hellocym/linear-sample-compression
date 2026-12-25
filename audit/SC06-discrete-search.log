@@ -1,0 +1,49 @@
+Independent exact certificate verified.
+Independent exact certificate verified.
+{
+  "vc": 2,
+  "rows": [
+    3,
+    4,
+    9,
+    10,
+    12,
+    15
+  ],
+  "budget": 2,
+  "all_partial_samples": 62,
+  "exact_fit_certificate": true,
+  "global_orders_checked": 720,
+  "orders_succeeding_on_all_four": 0,
+  "private_sample_failures": [
+    [
+      [
+        7,
+        3
+      ],
+      180
+    ],
+    [
+      [
+        11,
+        11
+      ],
+      180
+    ],
+    [
+      [
+        13,
+        9
+      ],
+      180
+    ],
+    [
+      [
+        14,
+        10
+      ],
+      180
+    ]
+  ]
+}
+Independent exact certificate verified.
