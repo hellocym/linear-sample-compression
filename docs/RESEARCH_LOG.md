@@ -200,3 +200,7 @@ The upstream archives and third-party source files are intentionally fetched fro
 ## 6. Structural decomposition (2026-12-25)
 
 See [structural research note](SC06StructuralDecompositionNotes.md). Repeated same-class XOR admits ordinary size 15k+3; a general fixed-arity Boolean composition admits size (9+6m)R+3; meet-closed classes admit exact d-point compression; ambient signed-meet covers yield a bounded prior; and strict covers require m*2^d >= n^d for the one-hot product class. Exact finite evidence separates common-factor and distinct-factor XOR at VC2. The universal structural decomposition remains open.
+
+## 7. Ambient cover obstruction (2026-12-25)
+
+The proposed universal signed-meet ambient cover route is false. The incidence class with k=2^d-1 has VC at most d; any cover by m signed-meet-closed superclasses of VC less than k requires n<=m*k*(k+1). The same class has ordinary compression at most 15d via one-sided small fibers. See [full proof and scope](SC06AmbientCoverObstruction.md).

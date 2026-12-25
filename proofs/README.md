@@ -90,3 +90,5 @@ These are research-stage folders, not Lean module import namespaces. Use the roo
 - [SampleCompressionBooleanComposition.lean](SC06-seed-research/05-prior-law/SampleCompressionBooleanComposition.lean)
 - [SampleCompressionMeetCover.lean](SC06-seed-research/05-prior-law/SampleCompressionMeetCover.lean)
 - [SampleCompressionStrictMeetObstruction.lean](SC06-seed-research/05-prior-law/SampleCompressionStrictMeetObstruction.lean)
+- [SampleCompressionAmbientObstruction.lean](SC06-seed-research/05-prior-law/SampleCompressionAmbientObstruction.lean)
+- [SampleCompressionOneSidedFibers.lean](SC06-seed-research/05-prior-law/SampleCompressionOneSidedFibers.lean)

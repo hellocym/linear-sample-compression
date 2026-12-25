@@ -114,7 +114,9 @@ Lean: [StrictMeetObstruction](../proofs/SC06-seed-research/05-prior-law/SampleCo
 declarations oneHot_vc, oneHot_shatters, strict_oneHot_cover_lower,
 strict_cover_unbounded_vc_one, oneHot_ambient_zero_prior.
 
-## 5. Next target
+## 5. Next target (historical; first route refuted)
+
+**Update:** the universal ambient-cover direction in item 1 has since been disproved. See [the follow-up obstruction and adaptive-fiber repair](SC06AmbientCoverObstruction.md).
 
 1. Seek a general ambient cover with at most 2^(Cd) signed-meet-closed classes,
    each of VC <= C'd, or give a genuine obstruction to that relaxed cover.

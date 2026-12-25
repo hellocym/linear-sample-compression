@@ -32,6 +32,8 @@ SC04–05 是对已发布工作的复现与模型适配，不主张新颖性或�
 
 - [结构分解新一轮](docs/SC06StructuralDecompositionNotes.md)：同类异或线性压缩、固定元数布尔组合、交封闭精确压缩及两种分解障碍。
 
+- [环境超类覆盖反例及替代机制](docs/SC06AmbientCoverObstruction.md)：即使允许任意签名与不计域大小的有限覆盖数量，线性 VC 环境交封闭覆盖仍不成立；同一反例类有一次种子的小候选池。
+
 [完整研究记录（定理声明、证书、来源）](docs/RESEARCH_LOG.md) · [全部 Lean 文件索引](proofs/README.md) · [有限实验与证书](experiments/README.md)
 
 ## 仓库目录 / Layout
