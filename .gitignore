@@ -1,0 +1,11 @@
+.lake/
+.sc04-replay/
+SC05Upstream20261225/
+SC04LiOriginal/
+__pycache__/
+*.olean
+*.ilean
+*.zip
+*.tar.gz
+*.tmp
+

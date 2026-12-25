@@ -1,0 +1,55 @@
+'ProjectSampleCompression.Combinatorial.two_part_of_seed_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProjectSampleCompression.Combinatorial.compressible_iff_conflictFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProjectSampleCompression.Combinatorial.incompatible_family_key_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProjectSampleCompression.Combinatorial.incompatible_family_obstructs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProjectSampleCompression.Combinatorial.majority_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectSampleCompression.Combinatorial.compressible_of_card_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProjectSampleCompression.SideInformation.twoPart_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectSampleCompression.SideInformation.zeroBits' depends on axioms: [propext, Quot.sound]
+'ProjectSampleCompression.SideInformation.quadratic_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectSampleCompression.SideInformation.seed_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectSampleCompression.Compactness.compressible_of_finite_restrictions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProjectSampleCompression.Compactness.compressible_iff_finite_restrictions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProjectSampleCompression.Compactness.not_compressible_finite_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProjectSampleCompression.Compactness.linear_iff_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectSampleCompression.FiniteTransport.side_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectSampleCompression.FiniteTransport.side_equiv' depends on axioms: [propext, Quot.sound]
+'ProjectSampleCompression.FiniteTransport.bitElimination_of_fin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProjectSampleCompression.FiniteTransport.quadraticNoBits_of_fin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProjectSampleCompression.FiniteTransport.fin_bit_elimination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProjectSampleCompression.FiniteTransport.bit_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectSampleCompression.FiniteTransport.side_of_li' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectSampleCompression.FiniteTransport.quadratic_with_bits_of_li' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProjectSampleCompression.FiniteTransport.quadratic_no_bits_of_li' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProjectSampleCompression.FiniteTransport.li_quadratic_with_bits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProjectSampleCompression.FiniteTransport.li_quadratic_no_bits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

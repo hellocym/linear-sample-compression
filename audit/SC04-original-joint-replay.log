@@ -1,0 +1,345 @@
+Lean (version 4.30.0, x86_64-unknown-linux-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+Checked WalkTail
+Checked Reduction
+Checked History
+Checked RecordCount
+Checked FinishBudget
+Checked Voting
+Checked Finish
+Checked Compactness
+Checked Decoder
+Checked FinishScale
+Checked FinishSteps
+Checked Potential
+Checked Iteration
+Checked PublicTree
+Checked PinnedTarget
+Checked TargetAudit
+Checked Prices
+Checked PublicSteps
+Checked MenuSeed
+Checked Drift
+Checked Edges
+Checked Sauer
+Checked ConditionalTarget
+Checked TeachingProduct
+Checked RealEdges
+Checked TraceEntropy
+Checked Prefix
+Checked LeafMove
+Checked RootEdges
+Checked Positive
+Checked TeachingCode
+Checked Prediction
+Checked Sparse
+Checked Encoding
+Checked TeachingBridge
+Checked GibbsBudget
+Checked Survival
+Checked TeachingCost
+Checked InitialCost
+Checked Return
+Checked SegmentBudget
+Checked Readback
+Checked ReturnHistory
+Checked CoinEntropy
+Checked Parameters
+Checked Shortening
+Checked FrozenBudget
+Checked FinalCost
+Checked GlobalPotential
+Checked Separation
+Checked SpernerPrep
+Checked SurvivorSet
+Checked Sperner
+Checked ReturnBounds
+Checked ActivationPrices
+Checked PublicReturn
+Checked BrouwerCube
+Checked ReturnSteps
+Checked BoxFixed
+Checked Score
+Checked Modes
+Checked Contraction
+Checked ActionMarket
+Checked Design
+Checked Hit
+Checked Paired
+Checked Terminal
+Checked Block
+Checked ActionTransition
+Checked Forced
+Checked ActionDesign
+Checked MarketLayer
+Checked PublicKernel
+Checked PublicVisits
+Checked ModeBlock
+Checked Transfer
+Checked Resample
+Checked Signal
+Checked FullTerminal
+Checked Cross
+Checked LocalWalk
+Checked FirstWindow
+Checked Permanent
+Checked Coupling
+Checked PublicReset
+Checked ObservedReset
+Checked Query
+Checked LocalConstruct
+Checked Transcript
+Checked LiveState
+Checked QueryBatch
+Checked WeightedScore
+Checked LiveTransition
+Checked StepTails
+Checked PublicLanding
+Checked LeafAncestry
+Checked RawDraw
+Checked ColumnStep
+Checked ExitCapital
+Checked GlobalStep
+Checked Exceptional
+Checked GlobalQueries
+Checked StoppedCost
+Checked QueryScale
+Checked EntryGuard
+Checked QueryControl
+Checked TrialTarget
+Checked SharedSegment
+Checked SharedCost
+Checked GuardedWalk
+Checked GlobalWalk
+Checked WalkHistory
+Checked WalkReset
+Checked PublicWalk
+Checked QueryWalk
+Checked LocalRates
+Checked QueryEndpoint
+Checked RateWindow
+Checked QueryTicks
+Checked TransferTail
+Checked CoordinateWalk
+Checked TransferLaw
+Checked GuidedBuild
+Checked BinaryTrace
+Checked Driving
+Checked UniformDriving
+Checked RateMachine
+Checked TransferScale
+Checked RateLetter
+Checked RowProjection
+Checked SegmentScale
+Checked RowLanding
+Checked GuidedRecord
+Checked EncodedReport
+Checked WindowClock
+Checked PhysicalMachine
+Checked TrialCore
+Checked GuidedExit
+Checked WindowReference
+Checked TrialVisits
+Checked TrialDrift
+Checked PhysicalSchedule
+Checked GuidedReference
+Checked TrialFinish
+Checked GuidedPhysical
+Checked TransferNumbers
+Checked QuadraticIndependent
+Checked PhysicalTransfer
+Checked RowSchedule
+Checked TrialSignal
+Checked Targets
+Checked Quadratic
+Checked HallCode
+Checked QuadraticAcceptance
+Checked CheckQuadratic
+Checked Independent
+Checked AtMost
+Checked Switches
+Checked LengthSensitive
+Checked Fallback
+Checked Combine
+Checked TwoSchemes
+Checked Unordered
+Checked LiCap
+Checked LengthCap
+Checked CapAudit
+'SampleCompression.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticAcceptance.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.quadraticAtMost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoKeys.unordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoKeys.liCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoKeys.noBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoKeys.lengthCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapAudit.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapAudit.plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapAudit.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replayed WalkTail (65 declarations read)
+Replayed History (28 declarations read)
+Replayed RecordCount (60 declarations read)
+Replayed Reduction (98 declarations read)
+Replayed FinishBudget (75 declarations read)
+Replayed Finish (49 declarations read)
+Replayed FinishScale (28 declarations read)
+Replayed FinishSteps (51 declarations read)
+Replayed PublicTree (59 declarations read)
+Replayed PublicSteps (55 declarations read)
+Replayed Voting (187 declarations read)
+Replayed Compactness (23 declarations read)
+Replayed Decoder (56 declarations read)
+Replayed Iteration (112 declarations read)
+Replayed Potential (104 declarations read)
+Replayed Prices (81 declarations read)
+Replayed MenuSeed (54 declarations read)
+Replayed Sauer (38 declarations read)
+Replayed PinnedTarget (9 declarations read)
+Replayed TargetAudit (3 declarations read)
+Replayed ConditionalTarget (11 declarations read)
+Replayed Drift (167 declarations read)
+Replayed Prefix (110 declarations read)
+Replayed LeafMove (56 declarations read)
+Replayed Edges (328 declarations read)
+Replayed TeachingProduct (39 declarations read)
+Replayed RealEdges (42 declarations read)
+Replayed RootEdges (42 declarations read)
+Replayed Positive (323 declarations read)
+Replayed Prediction (36 declarations read)
+Replayed TraceEntropy (25 declarations read)
+Replayed TeachingCode (35 declarations read)
+Replayed Sparse (36 declarations read)
+Replayed Encoding (76 declarations read)
+Replayed TeachingBridge (21 declarations read)
+Replayed Return (57 declarations read)
+Replayed TeachingCost (30 declarations read)
+Replayed Readback (15 declarations read)
+Replayed ReturnHistory (28 declarations read)
+Replayed Survival (83 declarations read)
+Replayed GibbsBudget (73 declarations read)
+Replayed InitialCost (25 declarations read)
+Replayed SegmentBudget (117 declarations read)
+Replayed CoinEntropy (37 declarations read)
+Replayed FrozenBudget (40 declarations read)
+Replayed FinalCost (26 declarations read)
+Replayed SurvivorSet (155 declarations read)
+Replayed PublicReturn (82 declarations read)
+Replayed Parameters (19 declarations read)
+Replayed Shortening (9 declarations read)
+Replayed GlobalPotential (48 declarations read)
+Replayed ReturnBounds (8 declarations read)
+Replayed ReturnSteps (47 declarations read)
+Replayed Separation (86 declarations read)
+Replayed SpernerPrep (210 declarations read)
+Replayed Sperner (67 declarations read)
+Replayed BrouwerCube (36 declarations read)
+Replayed ActivationPrices (48 declarations read)
+Replayed BoxFixed (3 declarations read)
+Replayed Modes (27 declarations read)
+Replayed ActionMarket (92 declarations read)
+Replayed Score (126 declarations read)
+Replayed Contraction (106 declarations read)
+Replayed Design (44 declarations read)
+Replayed Hit (72 declarations read)
+Replayed ActionTransition (65 declarations read)
+Replayed Paired (68 declarations read)
+Replayed Terminal (30 declarations read)
+Replayed MarketLayer (7 declarations read)
+Replayed ActionDesign (3 declarations read)
+Replayed Block (189 declarations read)
+Replayed ModeBlock (113 declarations read)
+Replayed Forced (23 declarations read)
+Replayed Resample (4 declarations read)
+Replayed FullTerminal (12 declarations read)
+Replayed LocalWalk (43 declarations read)
+Replayed PublicKernel (68 declarations read)
+Replayed PublicVisits (44 declarations read)
+Replayed Transfer (267 declarations read)
+Replayed Signal (62 declarations read)
+Replayed Cross (32 declarations read)
+Replayed FirstWindow (151 declarations read)
+Replayed Permanent (107 declarations read)
+Replayed Coupling (89 declarations read)
+Replayed PublicReset (16 declarations read)
+Replayed ObservedReset (15 declarations read)
+Replayed LocalConstruct (112 declarations read)
+Replayed LiveState (65 declarations read)
+Replayed LiveTransition (5 declarations read)
+Replayed PublicLanding (37 declarations read)
+Replayed RawDraw (64 declarations read)
+Replayed Query (23 declarations read)
+Replayed Transcript (43 declarations read)
+Replayed QueryBatch (66 declarations read)
+Replayed WeightedScore (7 declarations read)
+Replayed StepTails (27 declarations read)
+Replayed LeafAncestry (74 declarations read)
+Replayed ColumnStep (27 declarations read)
+Replayed GlobalStep (34 declarations read)
+Replayed GlobalQueries (27 declarations read)
+Replayed QueryScale (29 declarations read)
+Replayed TrialTarget (7 declarations read)
+Replayed ExitCapital (34 declarations read)
+Replayed Exceptional (40 declarations read)
+Replayed StoppedCost (49 declarations read)
+Replayed QueryControl (32 declarations read)
+Replayed EntryGuard (19 declarations read)
+Replayed SharedSegment (80 declarations read)
+Replayed SharedCost (44 declarations read)
+Replayed GuardedWalk (43 declarations read)
+Replayed GlobalWalk (12 declarations read)
+Replayed WalkHistory (40 declarations read)
+Replayed WalkReset (15 declarations read)
+Replayed QueryWalk (14 declarations read)
+Replayed PublicWalk (40 declarations read)
+Replayed QueryTicks (10 declarations read)
+Replayed QueryEndpoint (7 declarations read)
+Replayed LocalRates (72 declarations read)
+Replayed CoordinateWalk (69 declarations read)
+Replayed GuidedBuild (45 declarations read)
+Replayed RateWindow (43 declarations read)
+Replayed TransferTail (83 declarations read)
+Replayed TransferLaw (117 declarations read)
+Replayed BinaryTrace (37 declarations read)
+Replayed Driving (146 declarations read)
+Replayed UniformDriving (135 declarations read)
+Replayed TransferScale (17 declarations read)
+Replayed SegmentScale (17 declarations read)
+Replayed RowProjection (25 declarations read)
+Replayed RowLanding (13 declarations read)
+Replayed RateMachine (56 declarations read)
+Replayed RateLetter (89 declarations read)
+Replayed EncodedReport (9 declarations read)
+Replayed GuidedRecord (74 declarations read)
+Replayed WindowClock (66 declarations read)
+Replayed TrialCore (48 declarations read)
+Replayed TrialDrift (13 declarations read)
+Replayed TrialVisits (5 declarations read)
+Replayed TrialFinish (4 declarations read)
+Replayed PhysicalMachine (79 declarations read)
+Replayed GuidedExit (19 declarations read)
+Replayed PhysicalSchedule (11 declarations read)
+Replayed WindowReference (15 declarations read)
+Replayed GuidedReference (2 declarations read)
+Replayed GuidedPhysical (22 declarations read)
+Replayed PhysicalTransfer (2 declarations read)
+Replayed TransferNumbers (9 declarations read)
+Replayed RowSchedule (7 declarations read)
+Replayed TrialSignal (4 declarations read)
+Replayed Quadratic (3 declarations read)
+Replayed AtMost (3 declarations read)
+Replayed QuadraticIndependent (2 declarations read)
+Replayed QuadraticAcceptance (1 declarations read)
+Replayed Independent (8 declarations read)
+Replayed CheckQuadratic (6 declarations read)
+Replayed Targets (7 declarations read)
+Replayed HallCode (65 declarations read)
+Replayed Switches (52 declarations read)
+Replayed Fallback (25 declarations read)
+Replayed Combine (21 declarations read)
+Replayed TwoSchemes (2 declarations read)
+Replayed Unordered (19 declarations read)
+Replayed LengthSensitive (10 declarations read)
+Replayed LiCap (9 declarations read)
+Replayed LengthCap (6 declarations read)
+Replayed CapAudit (3 declarations read)
+Verified project replay (166 modules)
+All three expanded targets accepted.

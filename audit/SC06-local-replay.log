@@ -1,0 +1,126 @@
+'TwoKeys.code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoKeys.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoKeys.few' depends on axioms: [propext, Quot.sound]
+'TwoKeys.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoKeys.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoKeys.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoKeys.unordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.LinearSampleCompression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.agree_of_vc_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.compress_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.Audit.shatters_iff_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.Audit.compressible_iff_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.Audit.linear_iff_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.Audit.compress_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.Combinatorial.two_part_of_seed_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.Combinatorial.compressible_iff_conflictFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.Combinatorial.incompatible_family_key_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.Combinatorial.incompatible_family_obstructs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.Combinatorial.majority_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.Combinatorial.compressible_of_card_le_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SideInformation.twoPart_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SideInformation.zeroBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SideInformation.quadratic_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SideInformation.seed_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SideInformation.matching_weight' depends on axioms: [propext, Quot.sound]
+'SampleCompression.SideInformation.zero_points_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SideInformation.degree_hall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.Compactness.compressible_of_finite_restrictions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.Compactness.compressible_iff_finite_restrictions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.Compactness.not_compressible_finite_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.Compactness.linear_iff_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.FiniteTransport.side_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.FiniteTransport.side_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.FiniteTransport.bitElimination_of_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.FiniteTransport.quadraticNoBits_of_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.FiniteTransport.fin_bit_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.FiniteTransport.bit_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.VCOne.compress_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.seed_mass_of_bounded_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.extreme_seed_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.compressible_of_positive_breadth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.seed_mass_of_positive_breadth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.extreme_vcAtMost_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.bounded_vc_not_bounded_breadth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.DimensionHalving.support_reduces_to_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.DimensionHalving.raw_conditioning_cannot_halve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.DimensionHalving.compose_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.DimensionHalving.linearBits_of_halving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.DimensionHalving.linear_of_halving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.DimensionHalving.local_halving_side_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.DimensionHalving.linear_of_finite_halving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.DimensionHalving.linear_iff_finite_halving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.small_pool_of_adaptive_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.uniform_mass_of_small_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.side_of_small_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.compressible_of_adaptive_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.replicatedCube_vc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.replicatedCube_cover_vc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.global_approximate_halving_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.DimensionHalving.compose_remainder_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.DimensionHalving.local_halving_remainder_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.DimensionHalving.linear_of_finite_halving_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.DimensionHalving.linear_iff_finite_halving_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.weak_weight_budget' depends on axioms: [propext, Quot.sound]
+'SampleCompression.SeedResearch.weak_pool_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.two_part_of_weak_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.compressible_of_weak_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.weakOn_of_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.tracePool_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.compressible_of_weak_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.tracePool_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.tracePool_has_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.linear_of_finite_weak_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.quarter_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.bad_local_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.weakOn_of_local_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.linear_of_finite_local_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.trace_system_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.tracePool_is_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.linear_of_finite_selectable_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.selectable_of_fixed_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.finite_weak_pool_iff_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.vcOne_weak_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.smallSupport_weak_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.weak_trace_of_bounded_version_errors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.subclass_smallSupport_weak_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

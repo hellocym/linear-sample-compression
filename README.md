@@ -1,0 +1,115 @@
+# Linear Sample Compression Conjecture / 线性样本压缩猜想
+
+> **Research status:** The arbitrary-domain quadratic bound without auxiliary bits has been independently replayed and connected to our local Lean model. **The general linear conjecture is still open.**  
+> **研究状态：** 已完成二次上界及去辅助信息的严格形式化与原始证明复核；一般线性上界尚未证明。
+
+This repository collects the mathematical reductions, reproducible Lean formalizations, counterexamples, and ongoing candidate-pool research developed for the [Goldbach conjecture proposal](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/13910). It is an independent research repository, not an official accepted Goldbach submission.
+
+本仓库记录样本压缩猜想的独立研究，不将条件性归约或反例错误标记为母猜想的证明。
+
+## 1. Mathematical target / 数学目标
+
+Let H ⊆ {0,1}^X be a binary concept class of VC dimension at most d. A sample S is a finite unordered set of labeled points realized by some member of H. We seek a universal constant C such that there are fixed encoding and decoding maps satisfying
+
+- encode(S) ⊆ S;
+- |encode(S)| ≤ C d;
+- decode(encode(S)) agrees with every label in S.
+
+The decoder is allowed to output a hypothesis outside H. It receives only the unordered labeled subset: no auxiliary bits, ordering, or original sample length. The local Lean statement is `SampleCompression.LinearSampleCompression` in [SampleCompression.lean](SampleCompression.lean).
+
+## 2. Verified work / 已验证成果
+
+| ID | Result | Status |
+|---|---|---|
+| SC01 | Local model, exact statement and equivalent formulations | Verified |
+| SC02 | VC dimension ≤ 1: compression to a single labeled point | Verified |
+| SC03 | Compactness: finite-domain restrictions suffice for arbitrary domains | Verified |
+| SC04 | Arbitrary-domain O(d²) compression, connected to Li's quadratic theorem | **Verified, unconditional** |
+| SC05 | Remove auxiliary information: k points and b bits become at most 9k + 3b + 3 labeled points | **Verified, unconditional** |
+| SC06-A–D | Conflict-free key formulation, capacity obstruction, majority and seed-mass reductions | Verified |
+| SC06-E | General linear candidate-pool construction | **Open**; several sufficient conditions and special cases verified |
+
+SC04 is a verification and adaptation of a published preprint proof, not a new claim of priority. SC05 similarly uses the Zhou–Rong–Lin proof. Upstream author credit and exact replay details are in the references and audit records below.
+
+### Main formalized declarations
+
+- `SampleCompression.VCOne.compress_one` — VC≤1 one-point compression.
+- `SampleCompression.Compactness.linear_iff_finite` — finite-to-arbitrary-domain reduction.
+- `SampleCompression.FiniteTransport.bit_elimination` — general auxiliary-bit elimination.
+- `ProjectSampleCompression.FiniteTransport.li_quadratic_no_bits` — unconditional quadratic bound, in [SC04LocalProjectPinned.lean](SC04LocalProjectPinned.lean), with the upstream namespace isolated.
+- `SampleCompression.DimensionHalving.linear_iff_finite_halving_verified` — equivalence with an adaptive finite halving condition; its construction is still open.
+- `SampleCompression.SeedResearch.linear_of_finite_selectable_trace` — a sufficient fixed trace-system construction.
+- `SampleCompression.SeedResearch.finite_weak_pool_iff_linear` — unrestricted linear weak-pool existence is equivalent to the original conjecture; it is not a completed proof.
+
+## 3. SC06-E: latest candidate-pool research / 当前主线
+
+### 3.1 Weak trace pools
+
+For a seed K ⊆ S, a fixed candidate pool P(K) contains one representative of each nonempty H-trace on K, hence |P(K)| ≤ 2^|K|. The weak condition asks for a distribution on P(K) under which every label in S has error at most 1/4. The pool depends only on K and H, not the original sample.
+
+We proved the following:
+
+1. An integer-weight candidate law with per-coordinate error ≤ 1/4 implies a 3/4-agreement witness for every subsample.
+2. If |P(K)| ≤ 2^t and such a weak condition holds, an error-triggered weighted vote plus at most 8t distinct correction examples reconstructs the sample. Previously kept examples are explicitly overwritten, so no correction example needs to be repeated.
+3. With |K| ≤ r, SC05 gives a no-auxiliary-information bound of 15(r + 8t) + 3. In particular, r=t=Ad gives a global linear bound (135A+3)d after treating d=0 separately.
+4. A stronger local exact-test alternative suffices: every subsample of at most 4(t+1) labels can be fitted by some member of the pool. A greedy elimination argument turns failure of 3/4-agreement into a short inconsistent witness.
+
+These are verified in [SampleCompressionWeakPool.lean](SampleCompressionWeakPool.lean), [SampleCompressionLocalTrace.lean](SampleCompressionLocalTrace.lean), and [SampleCompressionTraceSelector.lean](SampleCompressionTraceSelector.lean).
+
+**Remaining precise target:** prove `FiniteSelectableWeakTrace` (or another sufficient linear construction) for arbitrary finite binary VC classes. The general theorem is not yet established.
+
+### 3.2 Actual constructions and obstructions
+
+- [SampleCompressionVCOneWeakTrace.lean](SampleCompressionVCOneWeakTrace.lean): every fixed trace system of a VC≤1 class admits a weak law selected by at most **4** labeled seed points, using laminar maximal disagreement sets.
+- [SampleCompressionSmallSupportWeakTrace.lean](SampleCompressionSmallSupportWeakTrace.lean): bounded-support classes in every dimension admit a seed of at most **4d** points, using four saturated supports.
+- [SampleCompressionGreedyWeakTrace.lean](SampleCompressionGreedyWeakTrace.lean): an arbitrary class with a bounded-error initial version space admits a seed of size |K₀|+4r; this includes **every subclass** of the bounded-support class (4d), without assuming downward closure.
+- [SampleCompressionAdaptivePool.lean](SampleCompressionAdaptivePool.lean): an already compressible baseline class plus r sample-specific disagreements yields a candidate pool and a no-bits bound 12(r+k)+3.
+- [SampleCompressionAdaptivePoolObstruction.lean](SampleCompressionAdaptivePoolObstruction.lean): a single global lower-VC approximate baseline cannot generally halve dimension, even with improper baselines.
+- [SampleCompressionHalvingRemainder.lean](SampleCompressionHalvingRemainder.lean): disjoint seed/remainder composition improves the hypothetical linear halving constant to (30(A+1)+3)d.
+- [SampleCompressionDimensionHalving.lean](SampleCompressionDimensionHalving.lean) and [SampleCompressionSeedResearch.lean](SampleCompressionSeedResearch.lean): raw version-space conditioning and bounded exact intersection breadth have formal counterexamples.
+
+## 4. Reproduce / 复现
+
+### Lean 4.36.0 local proof suite (SC01–03, SC05, SC06)
+
+Prerequisites: Git, Python 3.10+, elan, Lean 4.36.0, and the pinned Mathlib cache.
+
+```sh
+lake exe cache get
+python fetch_upstream.py
+python replay_sc06.py
+```
+
+The upstream downloader obtains the six original SC05 Lean modules from arXiv and checks SHA-256 before use. The replay applies only explicitly documented 4.30-to-4.36 mechanical API renames in memory and concatenates the local declarations in dependency order. The saved sources are not changed. It uses `-DwarningAsError=true`.
+
+The complete local suite was replayed with exit code 0, no warnings and no sorryAx. See [audit/SC06-local-replay.log](audit/SC06-local-replay.log).
+
+An existing environment can be reused:
+
+```sh
+python replay_sc06.py --lean-project /path/to/lean-project --upstream-dir /path/to/original-anc-files
+```
+
+Pinned Mathlib commit: `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`.
+
+### Lean 4.30.0 original proof and local quadratic adapter (SC04/SC05)
+
+```sh
+bash ReplaySC04Pinned.sh
+```
+
+The wrapper downloads and verifies the original Li archive and Zhou–Rong–Lin companion sources, then runs the original verifier and verifies our adapter against the actual compiled upstream declarations. This replay uses Lean 4.30.0 and Mathlib `c5ea00351c28e24afc9f0f84379aa41082b1188f`.
+
+See [audit/SC04ReplayProvenance.md](audit/SC04ReplayProvenance.md), [original verifier log](audit/SC04-original-joint-replay.log) and [local target log](audit/SC04-local-project-pinned.log). The original 166-module joint declaration replay completed successfully; the two local unconditional target declarations use only the standard Lean axioms `propext`, `Classical.choice`, and `Quot.sound`.
+
+## 5. Sources and attribution / 参考资料
+
+- S. Floyd and M. Warmuth, **Sample Compression, Learnability, and the Vapnik–Chervonenkis Dimension**, Machine Learning 21, 269–304 (1995), [DOI](https://doi.org/10.1007/BF00993552).
+- Qiaoshu Li, **Entropy estimates for sample compression in binary concept classes**, v1.0.0, [Zenodo DOI](https://doi.org/10.5281/zenodo.25236907), [original archive](https://zenodo.org/api/records/25236907/files/Entropy-estimates-v1.0.0.zip/content). SHA-256: `a3cac690b3a56a1b30d972255b1c456996b4d048a86ab944eb2e325d369cb3d5`.
+- Jianghong Zhou, Hao Rong, Chen Lin, **Length-Sensitive Sample Compression for Finite VC Classes**, [arXiv:2612.25653v1](https://arxiv.org/abs/2612.25653v1), [ancillary proof files](https://arxiv.org/src/2612.25653v1/anc). Proposition 11 is the SC05 bit-elimination input.
+- [Goldbach: research proposal #13910](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/13910).
+
+The upstream archives and third-party source files are intentionally fetched from the authors' own publication endpoints rather than republished here. The local mathematics and Lean development used AI-assisted research and proof engineering. No external submission or acceptance is implied.
+
+**Last verified:** 2026-12-25.
+
