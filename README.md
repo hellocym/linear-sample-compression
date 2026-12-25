@@ -28,6 +28,7 @@ SC04–05 是对已发布工作的复现与模型适配，不主张新颖性或�
 - [弱候选池及有限反例](docs/SC06CommonSubseedNotes.md)：公共种子、固定排序与多代表列表。
 - [正规一致学习器与下一步](docs/SC06ProperLearnerPlan.md)：稀疏类 3d 最优种子、VC2 线型类有界交叠、指数候选支撑下界。
 - [最新：先验与 KL 半径](docs/SC06PriorLawNotes.md)：如果固定种子先验的弱分布 KL 半径为 B 比特，则只需 ≤6B 个纠错点；给定 r 个种子点，无辅助信息压缩上界为 15(r+6B)+3。**一般线性先验构造尚未完成。**
+- [先验构造的新结果](docs/SC06PriorConstructionNotes.md)：克隆均匀先验反例、分组修复、六行 VC2 的一点评价零半径压缩与有限类混合。
 
 [完整研究记录（定理声明、证书、来源）](docs/RESEARCH_LOG.md) · [全部 Lean 文件索引](proofs/README.md) · [有限实验与证书](experiments/README.md)
 

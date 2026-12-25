@@ -48,7 +48,11 @@
     "proofs/SC06-seed-research/04-common-subseed/SampleCompressionStrongLaw.lean",
     "proofs/SC06-seed-research/04-common-subseed/SampleCompressionMassObstruction.lean",
     "proofs/SC06-seed-research/05-prior-law/SampleCompressionPriorLaw.lean",
-    "proofs/SC06-seed-research/05-prior-law/SampleCompressionPriorMenu.lean"
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionPriorMenu.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionClonePrior.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionBalancedClonePrior.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionFreePriorGap.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionPriorUnion.lean"
   ],
   "sc05_prefix": [
     "proofs/SC01-model/SampleCompression.lean",

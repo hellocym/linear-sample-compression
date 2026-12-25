@@ -42,7 +42,7 @@ This gives an explicit obstruction to **uniform raw version-space priors** in ge
 (1+M+...+M^(k−1))/(M^k+1+M+...+M^(k−1))
  < 1/(M−1) = 3^(-(B+2)).
 
-Here the denominator displayed is a convenient worst-case upper-ratio bound attained when every smaller group remains; deleting any smaller groups only decreases the ratio. Thus the necessary prior-mass test fails for every such K, although the sample is realized. This is a paper construction applying the verified necessary inequality; the full finite-class construction is not yet encoded in Lean. It refutes this specific naive prior family, not the existence of a well-designed prior.
+Here the denominator displayed is a convenient worst-case upper-ratio bound attained when every smaller group remains; deleting any smaller groups only decreases the ratio. Thus the necessary prior-mass test fails for every such K, although the sample is realized. The full finite-class construction was subsequently encoded and checked in SampleCompressionClonePrior.lean; see [prior-construction notes](SC06PriorConstructionNotes.md). It refutes this specific naive prior family, not the existence of a well-designed prior.
 
 ## 4. Revised target
 

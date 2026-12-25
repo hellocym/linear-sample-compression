@@ -7,6 +7,7 @@ from trace_discrete_oracle import verify_unsat
 from trace_list_oracle import verify as verify_lists
 from proper_priority_oracle import verify as verify_proper
 from trace_priority_separation import main as verify_priority_orders
+from prior_density_oracle import verify as verify_prior
 
 ROOT = Path(__file__).resolve().parent.parent / "audit" / "SC06" / "certificates"
 
@@ -21,6 +22,19 @@ CHECKS = {
     "proper-plane-q3-best.json": verify_proper,
     "proper-plane-q3.json": verify_proper,
     "proper-sparse-vc2.json": verify_proper,
+    "prior-clones-uniform-r1-B2.json": verify_prior,
+    "prior-clones-version-r0-B2.json": verify_prior,
+    "prior-clones-version-r1-B0.json": verify_prior,
+    "prior-hard-free-r0-B2.json": verify_prior,
+    "prior-hard-free-r1-B0.json": verify_prior,
+    "prior-hard-free-r2-B0.json": verify_prior,
+    "prior-hard-uniform-r0-B2.json": verify_prior,
+    "prior-hard-uniform-r1-B2.json": verify_prior,
+    "prior-hard-uniform-r2-B1.json": verify_prior,
+    "prior-hard-version-r0-B2.json": verify_prior,
+    "prior-hard-version-r1-B1.json": verify_prior,
+    "prior-hard-version-r2-B0.json": verify_prior,
+    "prior-stars-version-r1-B0.json": verify_prior,
 }
 
 def main():

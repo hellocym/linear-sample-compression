@@ -267,3 +267,22 @@
 'SampleCompression.SeedResearch.priorWeakLaw_of_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SampleCompression.SeedResearch.priorWeakLaw_of_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SampleCompression.SeedResearch.massRows_prior_predicts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.cloneRows_vc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.uniform_clone_prior_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.balancedClonePool_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.clone_balanced_prior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.indexedPrior_zero_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.compressible_of_prior_pool_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.SmallObstruction.hardClass_prior_strict_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.linear_of_prior_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.priorWeakLaw_dominated_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.normal_prior_seed_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.prior_seed_pool_iUnion' depends on axioms: [propext, Classical.choice, Quot.sound]

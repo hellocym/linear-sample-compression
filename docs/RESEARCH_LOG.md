@@ -142,6 +142,16 @@ See [the construction and proofs](SC06CommonSubseedNotes.md). This narrows the d
 The remaining task is to design fixed seed-dependent priors with linear seed and KL radius for arbitrary classes; large candidate populations alone are no longer a decoding obstacle.
 
 
+### 3.9 Constructing priors: clone obstruction and repair, exact frontier, and class mixtures
+
+- [SampleCompressionClonePrior.lean](../proofs/SC06-seed-research/05-prior-law/SampleCompressionClonePrior.lean) formalizes the arbitrary-budget counterexample to uniform raw version-space priors already at VC≤2.
+- [SampleCompressionBalancedClonePrior.lean](../proofs/SC06-seed-research/05-prior-law/SampleCompressionBalancedClonePrior.lean) gives a proper group-aware repair on the same class with **one seed and KL radius two**, independently of private clone multiplicities.
+- [prior_density_oracle.py](../experiments/prior_density_oracle.py) searches shared seed priors using an exact rational density cap and saves independently verifiable positive certificates. [SampleCompressionFreePriorGap.lean](../proofs/SC06-seed-research/05-prior-law/SampleCompressionFreePriorGap.lean) proves that the six-row VC2 example has a one-seed zero-radius free prior, hence an actual improper one-point compression scheme despite the one-representative obstruction.
+- [SampleCompressionPriorUnion.lean](../proofs/SC06-seed-research/05-prior-law/SampleCompressionPriorUnion.lean) develops the finite class-mixture interface, with a logarithmic rather than linear cost for the number of component priors.
+
+[Detailed prior-construction notes and finite frontier](SC06PriorConstructionNotes.md). General linear sample compression remains open.
+
+
 ## 4. Reproduce / 复现
 
 ### Lean 4.36.0 local proof suite (SC01–03, SC05, SC06)
