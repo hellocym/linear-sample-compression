@@ -29,6 +29,15 @@ FILES = [
     "SampleCompressionVCOneWeakTrace.lean",
     "SampleCompressionSmallSupportWeakTrace.lean",
     "SampleCompressionGreedyWeakTrace.lean",
+    "SampleCompressionCertifiedBlocks.lean",
+    "SampleCompressionCertifiedStarObstruction.lean",
+    "SampleCompressionSparseTrace.lean",
+    "SampleCompressionDualFrequency.lean",
+    "SampleCompressionWeightedTraceTests.lean",
+    "SampleCompressionPullbackTrace.lean",
+    "SampleCompressionReplicatedPrimalDualObstruction.lean",
+    "SampleCompressionIrredundantTrace.lean",
+    "SampleCompressionSelectablePullback.lean",
 ]
 RENAMES = {"if_pos": "ite_eq_left", "if_neg": "ite_eq_right",
            "dif_pos": "dite_eq_left", "dif_neg": "dite_eq_right"}

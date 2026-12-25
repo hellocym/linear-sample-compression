@@ -124,3 +124,46 @@
 'SampleCompression.SeedResearch.subclass_smallSupport_weak_trace' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'SampleCompression.SeedResearch.weak_trace_of_certified_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.linear_of_certified_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.starClass_vc_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.certified_star_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.not_finite_uniform_certified_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.separating_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.weak_trace_of_sparse_error_traces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.weak_trace_of_dual_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.starClass_weak_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.dual_weight_budget' depends on axioms: [propext, Quot.sound]
+'SampleCompression.SeedResearch.weakLaw_failure_short_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.weakLaw_of_bounded_weighted_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.linear_of_weighted_trace_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.robust_weak_trace_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.replicated_smallSupport_weak_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.pullback_vcAtMost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.replicated_primal_dual_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.column_pullback_eq' depends on axioms: [propext, Quot.sound]
+'SampleCompression.SeedResearch.robust_trace_iff_irredundant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.linear_of_irredundant_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.selectable_weak_trace_pullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.selectable_trace_iff_irredundant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.linear_of_irredundant_selectable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

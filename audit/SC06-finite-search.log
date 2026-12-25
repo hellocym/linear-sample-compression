@@ -1,0 +1,32 @@
+{
+  "n": 6,
+  "hypotheses": 4,
+  "vc": 2,
+  "budget": 1,
+  "samples": 226,
+  "keys": 13,
+  "variables": 4797,
+  "constraints": 8320,
+  "fixed_first": false,
+  "solver_status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "exact_feasible_certificate": true,
+  "interpretation": "Exact rational certificate checked for every realizable partial sample."
+}
+{
+  "n": 4,
+  "hypotheses": 5,
+  "vc": 1,
+  "budget": 1,
+  "samples": 48,
+  "keys": 9,
+  "variables": 1005,
+  "constraints": 1441,
+  "fixed_first": false,
+  "solver_status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "exact_feasible_certificate": true,
+  "interpretation": "Exact rational certificate checked for every realizable partial sample."
+}
+Exact certificate verified.
+Exact certificate verified.

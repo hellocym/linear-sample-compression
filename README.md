@@ -68,6 +68,39 @@ These are verified in [SampleCompressionWeakPool.lean](SampleCompressionWeakPool
 - [SampleCompressionHalvingRemainder.lean](SampleCompressionHalvingRemainder.lean): disjoint seed/remainder composition improves the hypothetical linear halving constant to (30(A+1)+3)d.
 - [SampleCompressionDimensionHalving.lean](SampleCompressionDimensionHalving.lean) and [SampleCompressionSeedResearch.lean](SampleCompressionSeedResearch.lean): raw version-space conditioning and bounded exact intersection breadth have formal counterexamples.
 
+### 3.3 Follow-up: obstructions, quotient reduction and finite tests (25 December 2026)
+
+- [SampleCompressionCertifiedBlocks.lean](SampleCompressionCertifiedBlocks.lean) proves a sufficient four-block certificate criterion even when the full error sets are arbitrarily large.
+- [SampleCompressionCertifiedStarObstruction.lean](SampleCompressionCertifiedStarObstruction.lean) proves the universal version of that exact-disjointness condition **false already at VC dimension ≤2**. It is not a counterexample to linear sample compression.
+- [SampleCompressionSparseTrace.lean](SampleCompressionSparseTrace.lean) proves that, after an initial seed, if each sample point is misclassified by at most q distinct full-sample traces, then at most **4q** further seed points suffice. [SampleCompressionDualFrequency.lean](SampleCompressionDualFrequency.lean) applies this to arbitrary star-class samples: **9** seed points suffice for every fixed trace system.
+- [SampleCompressionWeightedTraceTests.lean](SampleCompressionWeightedTraceTests.lean) proves that failure of a 3/4 pointwise weak law for at most 2^t candidates has an explicit list witness of length **16(t+1)** on which all candidates have <7/8 agreement. This uses integer multiplicative weights rather than real-valued minimax.
+- [SampleCompressionPullbackTrace.lean](SampleCompressionPullbackTrace.lean) proves that duplicating coordinates preserves the robust weak-trace budget. [SampleCompressionReplicatedPrimalDualObstruction.lean](SampleCompressionReplicatedPrimalDualObstruction.lean) shows that an arbitrary bound on both raw row error size and raw per-column error multiplicity can fail simultaneously, even at VC≤2, although the example admits an eight-point robust weak seed.
+- [SampleCompressionIrredundantTrace.lean](SampleCompressionIrredundantTrace.lean) and [SampleCompressionSelectablePullback.lean](SampleCompressionSelectablePullback.lean) prove that both the robust and the original selectable finite weak-trace targets are unchanged by restricting to domains without duplicate evaluation columns. The constant does not increase.
+
+**Updated research target:** `FiniteIrredundantSelectableTrace` is equivalent to `FiniteSelectableWeakTrace`, which is sufficient for the original conjecture. The two-sided exact block strategy has been refuted as a universal criterion. Neither the sparse-row nor sparse-column sufficient condition exhausts arbitrary VC classes. The general linear construction remains open.
+
+### 3.4 Finite selectable-trace feasibility oracle
+
+[trace_feasibility.py](trace_feasibility.py) builds a finite mixed-integer model for one selector shared across **all realizable partial samples**, not merely the full labelings. A positive solver result is accepted only after independent exact rational verification of the chosen representatives, seed, and per-point errors for every sample. Numerical infeasibility is **not** reported as a formal proof.
+
+Two exact feasible certificates were obtained:
+
+| Instance | VC dim. | Seed budget | Realizable partial samples checked |
+|---|---:|---:|---:|
+| Star class on 3 vertices (6 distinct columns) | 2 | 1 | 226 |
+| Thresholds on 4 points | 1 | 1 | 48 |
+
+The certificates are [stars](audit/stars-v3-budget1-certificate.json) and [thresholds](audit/thresholds-n4-budget1-certificate.json); [search log](audit/SC06-finite-search.log).
+
+```sh
+# Requires SciPy (with scipy.optimize.milp).
+python trace_feasibility.py --case stars --n 3 --budget 1 --output certificate.json
+python trace_feasibility.py --verify certificate.json
+```
+
+The two positive finite instances do not imply a general bound or constitute a Lean proof of the open conjecture.
+
+
 ## 4. Reproduce / 复现
 
 ### Lean 4.36.0 local proof suite (SC01–03, SC05, SC06)
