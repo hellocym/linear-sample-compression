@@ -55,6 +55,8 @@ FILES = [
     "SampleCompressionProperEnsemble.lean",
     "SampleCompressionStrongLaw.lean",
     "SampleCompressionMassObstruction.lean",
+    "SampleCompressionPriorLaw.lean",
+    "SampleCompressionPriorMenu.lean",
 ]
 RENAMES = {"if_pos": "ite_eq_left", "if_neg": "ite_eq_right",
            "dif_pos": "dite_eq_left", "dif_neg": "dite_eq_right"}

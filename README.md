@@ -133,6 +133,15 @@ See [the construction and proofs](SC06CommonSubseedNotes.md). This narrows the d
 [proper_priority_oracle.py](proper_priority_oracle.py) verifies exact common-key optima 6 for sparse VC2, 5 for one order-two projective plane priority, and 6 for one order-three priority; in 20 tested order-three priorities the optimum was 5 or 6. The integer certificates are in audit/. [Full proof notes and revised research plan](SC06ProperLearnerPlan.md). The classical epsilon-net/dual-approximation route yields a coarse finite bound for arbitrary proper VC2 learners; local Lean verifies its integer-law, dual-VC and ensemble interfaces, not the external sampling estimates. The general linear target remains open.
 
 
+### 3.8 Decoder-known probability priors and relative-entropy correction
+
+- [SampleCompressionPriorLaw.lean](SampleCompressionPriorLaw.lean) proves that a 3/4 pointwise law within B bits of KL divergence of a fixed seed-dependent prior requires at most **6B correction labels**, independent of the candidate support size. A seed of r points and such a prior yield a no-side-information compression bound **15(r+6B)+3**. The unrestricted uniform finite prior formulation is equivalent to the original linear conjecture.
+- [SampleCompressionPriorMenu.lean](SampleCompressionPriorMenu.lean) proves the KL bound for a fixed mixture of at most 2^B baseline laws, and a zero-KL test for the earlier exponential-support example: its uniform row prior already fits the all-negative sample, with no correction. It also gives a necessary lower bound on the prior's mass of correct rows at every point.
+- [SC06PriorLawNotes.md](SC06PriorLawNotes.md) presents the precise new target and a paper counterexample to the naive uniform raw version-space prior at VC≤2. The class construction is not claimed to be Lean-checked, but its necessary KL-mass inequality is.
+
+The remaining task is to design fixed seed-dependent priors with linear seed and KL radius for arbitrary classes; large candidate populations alone are no longer a decoding obstacle.
+
+
 ## 4. Reproduce / 复现
 
 ### Lean 4.36.0 local proof suite (SC01–03, SC05, SC06)
