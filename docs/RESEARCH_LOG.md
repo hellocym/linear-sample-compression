@@ -216,3 +216,7 @@ The fixed-slack conditional terminal arithmetic yields O(d^2/log d) if the requi
 ## 10. Linear information lower bound and adaptive KL composition (2026-12-25)
 
 The full cube yields an explicit d<=6(k+b) lower bound, excluding universal little-o(d). Weighted-normal prior mixture, adaptive pivot and keyed KL composition, and a distributed-posterior mixture bound generalize the exact-pool interface. The unrestricted O(d) and o(d^2) targets remain open. See [proof notes](SC06LinearLowerAndAdaptivePrior.md).
+
+## 11. Weighted prior tails (2026-12-25)
+
+A fixed-prior weighted oracle with 1/8 error and KL budget B yields pointwise 3/4 weak accuracy at the same budget by fractional boosting. A tail mass >=2^(-B) suffices, and the reverse tail at error <=1/3 has mass >=2^(-4(B+1)). A nine-coordinate VC2 construction separates uniform-subset and arbitrary-weight tail tests. See [proof and scope](SC06WeightedPriorTailNotes.md).

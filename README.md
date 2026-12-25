@@ -40,6 +40,8 @@ SC04–05 是对已发布工作的复现与模型适配，不主张新颖性或�
 
 - [严格线性下界与自适应 KL 先验](docs/SC06LinearLowerAndAdaptivePrior.md)：排除通用小 o(d)，并允许加权局部组件、无序键和分布式后验联合形成弱预测。
 
+- [加权先验尾部条件](docs/SC06WeightedPriorTailNotes.md)：任意权重的高正确率尾部充足即推出全局弱先验，反向界及均匀子集与任意权重的 VC2 分离。
+
 [完整研究记录（定理声明、证书、来源）](docs/RESEARCH_LOG.md) · [全部 Lean 文件索引](proofs/README.md) · [有限实验与证书](experiments/README.md)
 
 ## 仓库目录 / Layout
