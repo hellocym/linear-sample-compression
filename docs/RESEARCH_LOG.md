@@ -220,3 +220,7 @@ The full cube yields an explicit d<=6(k+b) lower bound, excluding universal litt
 ## 11. Weighted prior tails (2026-12-25)
 
 A fixed-prior weighted oracle with 1/8 error and KL budget B yields pointwise 3/4 weak accuracy at the same budget by fractional boosting. A tail mass >=2^(-B) suffices, and the reverse tail at error <=1/3 has mass >=2^(-4(B+1)). A nine-coordinate VC2 construction separates uniform-subset and arbitrary-weight tail tests. See [proof and scope](SC06WeightedPriorTailNotes.md).
+
+## 12. Joint block descent and finite multiset tails (2026-12-25)
+
+The finite 48(B+1)-tuple prior test gives all weighted tails with one extra bit; the nine-point gap has a unique shortest length-13 count vector. A joint witness-cover criterion enables rank drop, but the singleton-slice transversal can be arbitrarily expensive at VC3; even joint one-rank descent can cost r-1 in a parametric family. See [proof and scope](SC06JointDescentNotes.md).

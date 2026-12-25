@@ -1,0 +1,62 @@
+{
+  "slice": [
+    {
+      "n": 4,
+      "k": 2,
+      "coordinates": 22,
+      "rows": 49,
+      "max_blocks": 6,
+      "pure": 6,
+      "mixed": 0,
+      "min_bad_private": 2,
+      "transversal": 3,
+      "after_two": 2
+    },
+    {
+      "n": 5,
+      "k": 2,
+      "coordinates": 35,
+      "rows": 91,
+      "max_blocks": 100,
+      "pure": 10,
+      "mixed": 90,
+      "min_bad_private": 2,
+      "transversal": 4,
+      "after_two": 2
+    },
+    {
+      "n": 6,
+      "k": 3,
+      "coordinates": 66,
+      "rows": 181,
+      "max_blocks": 200,
+      "pure": 20,
+      "mixed": 180,
+      "min_bad_private": 3,
+      "transversal": 4,
+      "after_two": 2
+    }
+  ],
+  "multiset": {
+    "checked": 497419,
+    "minimum": 13,
+    "counts": [
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "rank4": {
+    "r": 4,
+    "coordinates": 86,
+    "rows": 341,
+    "checked_short_seeds": 3742,
+    "exact_joint_drop_cost": 3
+  }
+}

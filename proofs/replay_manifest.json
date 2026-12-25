@@ -70,7 +70,10 @@
     "proofs/SC06-seed-research/05-prior-law/SampleCompressionDistributedPrior.lean",
     "proofs/SC06-seed-research/05-prior-law/SampleCompressionWeightedOracle.lean",
     "proofs/SC06-seed-research/05-prior-law/SampleCompressionPriorTail.lean",
-    "proofs/SC06-seed-research/05-prior-law/SampleCompressionWeightedTailGap.lean"
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionWeightedTailGap.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionSliceDescent.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionMultisetGap.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionMultisetTransfer.lean"
   ],
   "sc05_prefix": [
     "proofs/SC01-model/SampleCompression.lean",

@@ -104,3 +104,9 @@ These are research-stage folders, not Lean module import namespaces. Use the roo
 - [SampleCompressionWeightedOracle.lean](SC06-seed-research/05-prior-law/SampleCompressionWeightedOracle.lean)
 - [SampleCompressionPriorTail.lean](SC06-seed-research/05-prior-law/SampleCompressionPriorTail.lean)
 - [SampleCompressionWeightedTailGap.lean](SC06-seed-research/05-prior-law/SampleCompressionWeightedTailGap.lean)
+
+### Joint descent and multiset tails
+
+- [Slice and witness-cover descent](SC06-seed-research/05-prior-law/SampleCompressionSliceDescent.lean)
+- [Minimum multiset gap](SC06-seed-research/05-prior-law/SampleCompressionMultisetGap.lean)
+- [Finite multiset transfer](SC06-seed-research/05-prior-law/SampleCompressionMultisetTransfer.lean)

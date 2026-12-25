@@ -13,11 +13,13 @@ from same_xor_obstruction import verify as verify_same_xor
 from xor_cuda_random_scan import verify as verify_xor_batch
 from common_price_certificate import verify as verify_common_price
 from weighted_tail_gap import verify as verify_weighted_tail_gap
+from slice_multiset_certificate import verify as verify_slice_multiset
 
 ROOT = Path(__file__).resolve().parent.parent / "audit" / "SC06" / "certificates"
 
 CHECKS = {
     "weighted-tail-gap.json": verify_weighted_tail_gap,
+    "slice-multiset-certificate.json": verify_slice_multiset,
     "common-price-multigate.json": verify_common_price,
     "xor-vc2-tree-batch-n6.json": verify_xor_batch,
     "xor-vc2-n6.json": verify_xor,

@@ -44,6 +44,8 @@ SC04–05 是对已发布工作的复现与模型适配，不主张新颖性或�
 
 [完整研究记录（定理声明、证书、来源）](docs/RESEARCH_LOG.md) · [全部 Lean 文件索引](proofs/README.md) · [有限实验与证书](experiments/README.md)
 
+- [联合降维与有限多重集尾部检验](docs/SC06JointDescentNotes.md)：有限权重检验、精确 13 点重复计数、联合见证覆盖及单步降维障碍。
+
 ## 仓库目录 / Layout
 
 | 目录 | 用途 |

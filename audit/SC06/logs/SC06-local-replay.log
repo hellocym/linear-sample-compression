@@ -403,3 +403,23 @@
 'SampleCompression.SeedResearch.uniform_subsets_have_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SampleCompression.SeedResearch.nonuniform_tail_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SampleCompression.SeedResearch.uniform_tail_class_vc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.joint_kill_iff_witness_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.two_slices_shatter_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.slice_decoder_correct_of_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.joint_block_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.singleton_transversal_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.gap_counts_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.gap_counts_all_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.minimal_gap_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.empirical_prior_tail_to_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.multiset_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.multiset_bad_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.finite_multiset_tail_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

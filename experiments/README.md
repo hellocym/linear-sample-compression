@@ -48,3 +48,5 @@ For the 64-bit XOR bitset search on 2-6 coordinates, install a CUDA toolkit with
     python experiments/xor_cuda_random_scan.py --verify batch.json
 
 Change the architecture for the installed GPU; on Windows the output executable is normally xor_cuda_bitset.exe. CPU mode uses NumPy. All positive witnesses are independently verified; zero tree-family matches do not constitute an UNSAT proof. See [native scan and proof notes](../docs/SC06AdaptiveFiberNotes.md).
+
+- [Slice and multiset certificate](slice_multiset_certificate.py): exact VC3 regressions and all multiplicity vectors through length thirteen; included in verify_all.py.
