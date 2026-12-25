@@ -60,7 +60,11 @@
     "proofs/SC06-seed-research/05-prior-law/SampleCompressionAmbientObstruction.lean",
     "proofs/SC06-seed-research/05-prior-law/SampleCompressionOneSidedFibers.lean",
     "proofs/SC06-seed-research/05-prior-law/SampleCompressionAdaptiveFiber.lean",
-    "proofs/SC06-seed-research/05-prior-law/SampleCompressionFiberDimensionObstruction.lean"
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionFiberDimensionObstruction.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionSubquadraticBudget.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionEntropySlackObstruction.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionCommonPrice.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionMultiGateObstruction.lean"
   ],
   "sc05_prefix": [
     "proofs/SC01-model/SampleCompression.lean",

@@ -208,3 +208,7 @@ The proposed universal signed-meet ambient cover route is false. The incidence c
 ## 8. Adaptive disagreement-fiber pools and exact CUDA search (2026-12-25)
 
 The one-pivot adaptive composition adds one seed and ceil(log2(2r+3)) bits, while the multi-point unordered candidate-pool composition pays 2(a+r) bits. A selector class refutes uniform pure-VC fiber drop for every fixed baseline. The native CUDA search independently verified 128 distinct six-coordinate maximal VC2 classes with two tree-generated VC1 factors. See [proof and scope](SC06AdaptiveFiberNotes.md).
+
+## 9. SC06-S: subquadratic terminal budget and common-price obstruction (2026-12-25)
+
+The fixed-slack conditional terminal arithmetic yields O(d^2/log d) if the required state can be constructed. Single- and multi-gate reservoirs show that enlarging the existing entropy slack, cheaply preserving the zero law, and inferring bounded common prices from local caps cannot work in general. Sparse-price transfer and the explicit branch support/price bounds are formalized. The reservoir class is itself linearly compressible. See [full reasoning and limits](SC06SubquadraticNotes.md).

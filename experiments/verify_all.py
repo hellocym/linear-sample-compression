@@ -11,10 +11,12 @@ from prior_density_oracle import verify as verify_prior
 from xor_factor_oracle import verify as verify_xor
 from same_xor_obstruction import verify as verify_same_xor
 from xor_cuda_random_scan import verify as verify_xor_batch
+from common_price_certificate import verify as verify_common_price
 
 ROOT = Path(__file__).resolve().parent.parent / "audit" / "SC06" / "certificates"
 
 CHECKS = {
+    "common-price-multigate.json": verify_common_price,
     "xor-vc2-tree-batch-n6.json": verify_xor_batch,
     "xor-vc2-n6.json": verify_xor,
     "xor-vc2-n7.json": verify_xor,

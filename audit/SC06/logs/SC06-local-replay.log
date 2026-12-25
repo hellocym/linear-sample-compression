@@ -339,3 +339,34 @@
 'SampleCompression.SeedResearch.selectorClass_vc' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SampleCompression.SeedResearch.selectorFiber_shatters' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SampleCompression.SeedResearch.no_uniform_fiber_vc_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.constant_slack_terminal_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.compressible_of_subquadratic_prior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.switched_slack_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.switch_gate_fixed_entropy_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.switch_mass_entropy_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.switchUniform_entropy_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.switchClass_vc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.switchRow_injective' depends on axioms: [propext, Quot.sound]
+'SampleCompression.SeedResearch.switched_product_entropy_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.switched_product_entropy_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.approximate_price_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.sparse_price_mean_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.common_price_cap_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.common_price_mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.multigate_small_seed_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.multigate_linear_compressible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.multigate_class_vc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.multigate_uncovered_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.multigate_common_price_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
