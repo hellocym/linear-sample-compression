@@ -110,3 +110,8 @@ These are research-stage folders, not Lean module import namespaces. Use the roo
 - [Slice and witness-cover descent](SC06-seed-research/05-prior-law/SampleCompressionSliceDescent.lean)
 - [Minimum multiset gap](SC06-seed-research/05-prior-law/SampleCompressionMultisetGap.lean)
 - [Finite multiset transfer](SC06-seed-research/05-prior-law/SampleCompressionMultisetTransfer.lean)
+
+### Exact shared-prior tests and proper capacity
+
+- [Exact weighted tests and capacity](SC06-seed-research/05-prior-law/SampleCompressionExactTailTests.lean)
+- [Eight-hot seedless prior](SC06-seed-research/05-prior-law/SampleCompressionEightHotPrior.lean)

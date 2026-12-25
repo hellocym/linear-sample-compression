@@ -14,12 +14,19 @@ from xor_cuda_random_scan import verify as verify_xor_batch
 from common_price_certificate import verify as verify_common_price
 from weighted_tail_gap import verify as verify_weighted_tail_gap
 from slice_multiset_certificate import verify as verify_slice_multiset
+from shared_tail_oracle import verify as verify_shared_tail
+from shared_tail_zero_unsat import verify as verify_shared_tail_zero
 
 ROOT = Path(__file__).resolve().parent.parent / "audit" / "SC06" / "certificates"
 
 CHECKS = {
     "weighted-tail-gap.json": verify_weighted_tail_gap,
     "slice-multiset-certificate.json": verify_slice_multiset,
+    "shared-tail-onehot8-r0-B3.json": verify_shared_tail,
+    "shared-tail-gap9-r1-B1.json": verify_shared_tail,
+    "shared-tail-gap9-version-r1-B1.json": verify_shared_tail,
+    "shared-tail-gap9-version-r1-B2.json": verify_shared_tail,
+    "shared-tail-gap9-r1-B0-unsat.json": verify_shared_tail_zero,
     "common-price-multigate.json": verify_common_price,
     "xor-vc2-tree-batch-n6.json": verify_xor_batch,
     "xor-vc2-n6.json": verify_xor,

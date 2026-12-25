@@ -73,7 +73,9 @@
     "proofs/SC06-seed-research/05-prior-law/SampleCompressionWeightedTailGap.lean",
     "proofs/SC06-seed-research/05-prior-law/SampleCompressionSliceDescent.lean",
     "proofs/SC06-seed-research/05-prior-law/SampleCompressionMultisetGap.lean",
-    "proofs/SC06-seed-research/05-prior-law/SampleCompressionMultisetTransfer.lean"
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionMultisetTransfer.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionExactTailTests.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionEightHotPrior.lean"
   ],
   "sc05_prefix": [
     "proofs/SC01-model/SampleCompression.lean",

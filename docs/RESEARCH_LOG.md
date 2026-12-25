@@ -224,3 +224,7 @@ A fixed-prior weighted oracle with 1/8 error and KL budget B yields pointwise 3/
 ## 12. Joint block descent and finite multiset tails (2026-12-25)
 
 The finite 48(B+1)-tuple prior test gives all weighted tails with one extra bit; the nine-point gap has a unique shortest length-13 count vector. A joint witness-cover criterion enables rank drop, but the singleton-slice transversal can be arbitrarily expensive at VC3; even joint one-rank descent can cost r-1 in a parametric family. See [proof and scope](SC06JointDescentNotes.md).
+
+## 13. Exact shared-prior synthesis and proper seed capacity (2026-12-26)
+
+Exact eight/nine-point tail tests enable rational shared-key synthesis. The weighted-gap class has r=1,B=1 covering 4016 partial samples, while B=0 has a seven-sample Hall obstruction. Eight one-hot rows give a genuine r=0,B=3 tail prior versus exact B>=4. General proper sparse-support seed capacity excludes domain-independent B when r<d, even for KL weak priors. See [proof and scope](SC06SharedTailSynthesis.md).

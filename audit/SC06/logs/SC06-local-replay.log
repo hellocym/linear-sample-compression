@@ -423,3 +423,20 @@
 'SampleCompression.SeedResearch.finite_multiset_tail_transfer' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'SampleCompression.SeedResearch.eight_exact_test_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.eight_exact_test_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.shared_prior_event_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.shared_prior_moment_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.sparse_support_prior_capacity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.positive_pair_prior_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.nine_weight_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.eight_weight_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.nine_exact_test_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.nine_pair_test_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.nine_triple_test_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.shared_prior_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.eight_hot_error_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.eight_hot_seedless_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.eight_hot_exact_fit_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
