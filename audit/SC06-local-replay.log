@@ -139,7 +139,7 @@
  Quot.sound]
 'SampleCompression.SeedResearch.weak_trace_of_dual_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SampleCompression.SeedResearch.starClass_weak_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
-'SampleCompression.SeedResearch.dual_weight_budget' depends on axioms: [propext, Quot.sound]
+'SampleCompression.SeedResearch.dual_weight_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SampleCompression.SeedResearch.weakLaw_failure_short_list' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SampleCompression.SeedResearch.weakLaw_of_bounded_weighted_tests' depends on axioms: [propext,
  Classical.choice,
@@ -201,5 +201,35 @@
 'SampleCompression.SeedResearch.product_shatters' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SampleCompression.SeedResearch.two_vcOne_product' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SampleCompression.SeedResearch.SmallObstruction.hardClass_exact_selectable_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.finite_common_subseed_iff_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.subseedPool_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.subseedPool_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.compressible_of_trace_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.linear_of_finite_common_subseed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.no_weakOn_of_two_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.oriented_weighted_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.no_weakLaw_of_two_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.no_small_oriented_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.omit_common_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.onePointLearner_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.onePointLearner_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.arbitrarily_bad_common_subseed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.vcOne_errorBlockers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.proper_subseed_of_blockers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.vcOne_proper_consistent_subseed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.SmallObstruction.hardClass_list_exact_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.SmallObstruction.hardClass_list_strict_gap' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
