@@ -38,6 +38,8 @@ SC04–05 是对已发布工作的复现与模型适配，不主张新颖性或�
 
 - [SC06-S 通用次平方攻关](docs/SC06SubquadraticNotes.md)：末段固定误差余量的次平方预算、稀疏价格传递，以及多分支低熵容量对廉价共用价格的反例。
 
+- [严格线性下界与自适应 KL 先验](docs/SC06LinearLowerAndAdaptivePrior.md)：排除通用小 o(d)，并允许加权局部组件、无序键和分布式后验联合形成弱预测。
+
 [完整研究记录（定理声明、证书、来源）](docs/RESEARCH_LOG.md) · [全部 Lean 文件索引](proofs/README.md) · [有限实验与证书](experiments/README.md)
 
 ## 仓库目录 / Layout

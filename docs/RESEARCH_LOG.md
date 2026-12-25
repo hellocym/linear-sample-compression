@@ -212,3 +212,7 @@ The one-pivot adaptive composition adds one seed and ceil(log2(2r+3)) bits, whil
 ## 9. SC06-S: subquadratic terminal budget and common-price obstruction (2026-12-25)
 
 The fixed-slack conditional terminal arithmetic yields O(d^2/log d) if the required state can be constructed. Single- and multi-gate reservoirs show that enlarging the existing entropy slack, cheaply preserving the zero law, and inferring bounded common prices from local caps cannot work in general. Sparse-price transfer and the explicit branch support/price bounds are formalized. The reservoir class is itself linearly compressible. See [full reasoning and limits](SC06SubquadraticNotes.md).
+
+## 10. Linear information lower bound and adaptive KL composition (2026-12-25)
+
+The full cube yields an explicit d<=6(k+b) lower bound, excluding universal little-o(d). Weighted-normal prior mixture, adaptive pivot and keyed KL composition, and a distributed-posterior mixture bound generalize the exact-pool interface. The unrestricted O(d) and o(d^2) targets remain open. See [proof notes](SC06LinearLowerAndAdaptivePrior.md).
