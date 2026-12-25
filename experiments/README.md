@@ -37,3 +37,14 @@ Examples:
 Saved [search logs](../audit/SC06/logs/) distinguish exact verified cases from exploratory search results.
 
 See [structural decomposition notes](../docs/SC06StructuralDecompositionNotes.md) for the exact finite XOR obstruction and search results.
+
+## Optional native CUDA search
+
+For the 64-bit XOR bitset search on 2-6 coordinates, install a CUDA toolkit with nvcc and a compatible host compiler. The optional PyTorch path is not needed for the native executable or the standard-library certificate check.
+
+    nvcc -O3 -arch=sm_120 -o xor_cuda_bitset experiments/xor_cuda_bitset.cu
+    python experiments/xor_cuda_tree_scan.py audit/SC06/certificates/xor-vc2-n6.json --device native-cpu --native-exe ./xor_cuda_bitset
+    python experiments/xor_cuda_random_scan.py --n 6 --count 128 --seed 20261225 --native-exe ./xor_cuda_bitset --output batch.json
+    python experiments/xor_cuda_random_scan.py --verify batch.json
+
+Change the architecture for the installed GPU; on Windows the output executable is normally xor_cuda_bitset.exe. CPU mode uses NumPy. All positive witnesses are independently verified; zero tree-family matches do not constitute an UNSAT proof. See [native scan and proof notes](../docs/SC06AdaptiveFiberNotes.md).

@@ -58,7 +58,9 @@
     "proofs/SC06-seed-research/05-prior-law/SampleCompressionMeetCover.lean",
     "proofs/SC06-seed-research/05-prior-law/SampleCompressionStrictMeetObstruction.lean",
     "proofs/SC06-seed-research/05-prior-law/SampleCompressionAmbientObstruction.lean",
-    "proofs/SC06-seed-research/05-prior-law/SampleCompressionOneSidedFibers.lean"
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionOneSidedFibers.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionAdaptiveFiber.lean",
+    "proofs/SC06-seed-research/05-prior-law/SampleCompressionFiberDimensionObstruction.lean"
   ],
   "sc05_prefix": [
     "proofs/SC01-model/SampleCompression.lean",

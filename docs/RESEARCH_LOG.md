@@ -204,3 +204,7 @@ See [structural research note](SC06StructuralDecompositionNotes.md). Repeated sa
 ## 7. Ambient cover obstruction (2026-12-25)
 
 The proposed universal signed-meet ambient cover route is false. The incidence class with k=2^d-1 has VC at most d; any cover by m signed-meet-closed superclasses of VC less than k requires n<=m*k*(k+1). The same class has ordinary compression at most 15d via one-sided small fibers. See [full proof and scope](SC06AmbientCoverObstruction.md).
+
+## 8. Adaptive disagreement-fiber pools and exact CUDA search (2026-12-25)
+
+The one-pivot adaptive composition adds one seed and ceil(log2(2r+3)) bits, while the multi-point unordered candidate-pool composition pays 2(a+r) bits. A selector class refutes uniform pure-VC fiber drop for every fixed baseline. The native CUDA search independently verified 128 distinct six-coordinate maximal VC2 classes with two tree-generated VC1 factors. See [proof and scope](SC06AdaptiveFiberNotes.md).

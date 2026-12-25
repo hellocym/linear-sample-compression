@@ -325,3 +325,17 @@
  Quot.sound]
 'SampleCompression.SeedResearch.incidence_small_seed_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SampleCompression.SeedResearch.incidence_compressible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.keyed_cover_small_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.keyed_cover_compressible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.keyed_cover_of_local_compression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.adaptive_fiber_small_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.adaptive_fiber_compressible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.small_pool_of_compressible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.adaptive_fiber_of_local_compression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.selectorClass_vc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.selectorFiber_shatters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.no_uniform_fiber_vc_drop' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -34,6 +34,8 @@ SC04–05 是对已发布工作的复现与模型适配，不主张新颖性或�
 
 - [环境超类覆盖反例及替代机制](docs/SC06AmbientCoverObstruction.md)：即使允许任意签名与不计域大小的有限覆盖数量，线性 VC 环境交封闭覆盖仍不成立；同一反例类有一次种子的小候选池。
 
+- [自适应局部纤维及 CUDA 搜索](docs/SC06AdaptiveFiberNotes.md)：单点候选池拼接、多点无序拼接、纯 VC 降维障碍与 128 个 VC2 类的 CUDA 正例。
+
 [完整研究记录（定理声明、证书、来源）](docs/RESEARCH_LOG.md) · [全部 Lean 文件索引](proofs/README.md) · [有限实验与证书](experiments/README.md)
 
 ## 仓库目录 / Layout
