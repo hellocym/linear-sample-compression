@@ -233,3 +233,29 @@
 'SampleCompression.SeedResearch.SmallObstruction.hardClass_list_strict_gap' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'SampleCompression.SeedResearch.proper_subseed_bounded_errors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.proper_subseed_smallSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.proper_subseed_pair_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.prefixLearner_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.sparseLearner_no_short_common_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.sparseLearner_exact_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.pairSupport_vc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.proper_subseed_pairSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.lineLike_proper_subseed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.weakLaw_of_indexed_ensemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.common_seed_of_ensemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.lossRows_dual_vc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.strongLaw_of_weighted_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.common_seed_of_concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.exponential_mass_support_barrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SampleCompression.SeedResearch.massClass_vc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.massLearner_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.massLearner_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.massRows_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleCompression.SeedResearch.no_small_mass_ensemble' depends on axioms: [propext, Classical.choice, Quot.sound]

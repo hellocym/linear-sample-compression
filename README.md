@@ -122,6 +122,17 @@ In the exploratory search, all 215 tested irredundant VC≤2 classes on three co
 See [the construction and proofs](SC06CommonSubseedNotes.md). This narrows the direction to structured, preferably proper consistent learners, or adaptive approximate blockers, rather than arbitrary weak learner sparsification. General VC dimension ≥2 and the original linear conjecture remain open.
 
 
+### 3.7 Proper learners: sharp sparse bound, pair-overlap control, and the ensemble barrier
+
+- [SampleCompressionSparseLearner.lean](SampleCompressionSparseLearner.lean) improves the common key to |K0|+3r for any proper consistent learner after an initial seed with at most r remaining errors per output. For subclasses of d-sparse supports the bound is 3d.
+- [SampleCompressionSparseLearnerTight.lean](SampleCompressionSparseLearnerTight.lean) proves **exact optimum 3d** for an explicit fixed globally proper consistent learner on a finite VC=d sparse class and a full negative sample. In particular, the common-seed lower bound is six at VC=2; it is not a lower bound for unrestricted sample compression.
+- [SampleCompressionPairOverlap.lean](SampleCompressionPairOverlap.lean) permits two mistakes per point among eight outputs and bounds the key by |K0|+7+21r when distinct errors intersect in at most r points after K0. [SampleCompressionLineLikeLearner.lean](SampleCompressionLineLikeLearner.lean) derives VC≤r+1 and key≤7+21r for classes whose distinct positive supports intersect in at most r points. This gives **28 points for the line-like VC≤2 case** without bounding individual support size.
+- [SampleCompressionProperEnsemble.lean](SampleCompressionProperEnsemble.lean) proves the exact ensemble-to-common-seed interface (the union of n training subsets of size s costs ≤ns) and the primal/dual loss-family VC bounds in the local model. [SampleCompressionStrongLaw.lean](SampleCompressionStrongLaw.lean) derives a 7/8 pointwise integer law from universal 15/16 weighted-multiset agreement, and proves a half-mass concentration sufficient condition.
+- [SampleCompressionMassObstruction.lean](SampleCompressionMassObstruction.lean) proves an exponential ensemble-support obstruction for arbitrary fixed proper learners, even when each strong-law row is reachable with one training example. With VC≤2k+2, no ensemble of ≤2^k distinct rows trained on sets of ≤2^k points has a weak law in the constructed example. This does not rule out a common key of O(d), whose subsets can encode exponentially many candidates.
+
+[proper_priority_oracle.py](proper_priority_oracle.py) verifies exact common-key optima 6 for sparse VC2, 5 for one order-two projective plane priority, and 6 for one order-three priority; in 20 tested order-three priorities the optimum was 5 or 6. The integer certificates are in audit/. [Full proof notes and revised research plan](SC06ProperLearnerPlan.md). The classical epsilon-net/dual-approximation route yields a coarse finite bound for arbitrary proper VC2 learners; local Lean verifies its integer-law, dual-VC and ensemble interfaces, not the external sampling estimates. The general linear target remains open.
+
+
 ## 4. Reproduce / 复现
 
 ### Lean 4.36.0 local proof suite (SC01–03, SC05, SC06)
