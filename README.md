@@ -1,189 +1,88 @@
-# Linear Sample Compression Conjecture / 线性样本压缩猜想
+# Linear Sample Compression / 线性样本压缩猜想
 
-> **Research status:** The arbitrary-domain quadratic bound without auxiliary bits has been independently replayed and connected to our local Lean model. **The general linear conjecture is still open.**  
-> **研究状态：** 已完成二次上界及去辅助信息的严格形式化与原始证明复核；一般线性上界尚未证明。
+**研究状态：一般线性猜想尚未证明。** 已严格复验任意定义域上的二次上界与无辅助信息转换；当前主攻 SC06 的线性种子构造。This is an independent research repository, not an accepted proof of the open conjecture.
 
-This repository collects the mathematical reductions, reproducible Lean formalizations, counterexamples, and ongoing candidate-pool research developed for the [Goldbach conjecture proposal](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/13910). It is an independent research repository, not an official accepted Goldbach submission.
+本项目与 [Goldbach 研究提案 #13910](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/13910) 有关。数学证明、形式化代码、精确有限反例及实验均按研究阶段整理。
 
-本仓库记录样本压缩猜想的独立研究，不将条件性归约或反例错误标记为母猜想的证明。
+## 研究目标 / Problem
 
-## 1. Mathematical target / 数学目标
+设 H 是 VC 维数不超过 d 的二元概念类。对任意可实现的有限无序标记样本 S，寻找固定编码器和解码器，使编码器保留 S 的至多 C·d 个标记点，解码器仅使用该子集即可恢复 S 的全部标签。不允许额外的比特、顺序或原样本长度；允许解码器输出 H 之外的假设。
 
-Let H ⊆ {0,1}^X be a binary concept class of VC dimension at most d. A sample S is a finite unordered set of labeled points realized by some member of H. We seek a universal constant C such that there are fixed encoding and decoding maps satisfying
+The universal target is the Lean declaration [LinearSampleCompression](proofs/SC01-model/SampleCompression.lean).
 
-- encode(S) ⊆ S;
-- |encode(S)| ≤ C d;
-- decode(encode(S)) agrees with every label in S.
+## 阶段进度 / Status
 
-The decoder is allowed to output a hypothesis outside H. It receives only the unordered labeled subset: no auxiliary bits, ordering, or original sample length. The local Lean statement is `SampleCompression.LinearSampleCompression` in [SampleCompression.lean](SampleCompression.lean).
-
-## 2. Verified work / 已验证成果
-
-| ID | Result | Status |
+| 阶段 | 内容 | 状态 |
 |---|---|---|
-| SC01 | Local model, exact statement and equivalent formulations | Verified |
-| SC02 | VC dimension ≤ 1: compression to a single labeled point | Verified |
-| SC03 | Compactness: finite-domain restrictions suffice for arbitrary domains | Verified |
-| SC04 | Arbitrary-domain O(d²) compression, connected to Li's quadratic theorem | **Verified, unconditional** |
-| SC05 | Remove auxiliary information: k points and b bits become at most 9k + 3b + 3 labeled points | **Verified, unconditional** |
-| SC06-A–D | Conflict-free key formulation, capacity obstruction, majority and seed-mass reductions | Verified |
-| SC06-E | General linear candidate-pool construction | **Open**; several sufficient conditions and special cases verified |
+| [SC01](proofs/SC01-model/) | 问题的 Lean 模型与组合等价形式 | 已验证 |
+| [SC02](proofs/SC02-vc-one/) | VC≤1 的单点压缩 | 已验证 |
+| [SC03](proofs/SC03-compactness/) | 有限域到任意域的紧致性 | 已验证 |
+| [SC04](proofs/SC04-quadratic/) | 任意域 O(d²) 上界，接入 Li 的原始证明 | **已验证，无条件** |
+| [SC05](proofs/SC05-no-side-information/) | k 个样本点 + b 比特转换为 ≤9k+3b+3 个点 | **已验证，无条件** |
+| [SC06](proofs/SC06-seed-research/) | 线性种子构造、固定学习器与先验分布 | **一般情形仍开放** |
 
-SC04 is a verification and adaptation of a published preprint proof, not a new claim of priority. SC05 similarly uses the Zhou–Rong–Lin proof. Upstream author credit and exact replay details are in the references and audit records below.
+SC04–05 是对已发布工作的复现与模型适配，不主张新颖性或优先权。原始联合复验记录与作者归属见 [SC04/05 审计](audit/SC04-pinned/SC04ReplayProvenance.md)。
 
-### Main formalized declarations
+## SC06 当前研究
 
-- `SampleCompression.VCOne.compress_one` — VC≤1 one-point compression.
-- `SampleCompression.Compactness.linear_iff_finite` — finite-to-arbitrary-domain reduction.
-- `SampleCompression.FiniteTransport.bit_elimination` — general auxiliary-bit elimination.
-- `ProjectSampleCompression.FiniteTransport.li_quadratic_no_bits` — unconditional quadratic bound, in [SC04LocalProjectPinned.lean](SC04LocalProjectPinned.lean), with the upstream namespace isolated.
-- `SampleCompression.DimensionHalving.linear_iff_finite_halving_verified` — equivalence with an adaptive finite halving condition; its construction is still open.
-- `SampleCompression.SeedResearch.linear_of_finite_selectable_trace` — a sufficient fixed trace-system construction.
-- `SampleCompression.SeedResearch.finite_weak_pool_iff_linear` — unrestricted linear weak-pool existence is equivalent to the original conjecture; it is not a completed proof.
+- [弱候选池及有限反例](docs/SC06CommonSubseedNotes.md)：公共种子、固定排序与多代表列表。
+- [正规一致学习器与下一步](docs/SC06ProperLearnerPlan.md)：稀疏类 3d 最优种子、VC2 线型类有界交叠、指数候选支撑下界。
+- [最新：先验与 KL 半径](docs/SC06PriorLawNotes.md)：如果固定种子先验的弱分布 KL 半径为 B 比特，则只需 ≤6B 个纠错点；给定 r 个种子点，无辅助信息压缩上界为 15(r+6B)+3。**一般线性先验构造尚未完成。**
 
-## 3. SC06-E: latest candidate-pool research / 当前主线
+[完整研究记录（定理声明、证书、来源）](docs/RESEARCH_LOG.md) · [全部 Lean 文件索引](proofs/README.md) · [有限实验与证书](experiments/README.md)
 
-### 3.1 Weak trace pools
+## 仓库目录 / Layout
 
-For a seed K ⊆ S, a fixed candidate pool P(K) contains one representative of each nonempty H-trace on K, hence |P(K)| ≤ 2^|K|. The weak condition asks for a distribution on P(K) under which every label in S has error at most 1/4. The pool depends only on K and H, not the original sample.
+| 目录 | 用途 |
+|---|---|
+| [proofs/](proofs/) | 按 SC01–06 阶段归档的 Lean 证明；SC06 再按方向细分 |
+| [docs/](docs/) | 数学证明说明、研究计划、完整研究记录 |
+| [experiments/](experiments/) | 可复现的精确有限搜索和证书检查 |
+| [audit/](audit/) | 固定版本复验日志和 SAT/UNSAT、整数证书 |
+| [proofs/replay_manifest.json](proofs/replay_manifest.json) | 唯一的本地 Lean 依赖重放顺序 |
 
-We proved the following:
+根目录保留固定 toolchain、Mathlib manifest、下载与复验入口。旧的三份研究笔记链接也保留跳转页。可使用 python tools/check_layout.py 检查完整的证明清单、固定哈希和文档链接。
 
-1. An integer-weight candidate law with per-coordinate error ≤ 1/4 implies a 3/4-agreement witness for every subsample.
-2. If |P(K)| ≤ 2^t and such a weak condition holds, an error-triggered weighted vote plus at most 8t distinct correction examples reconstructs the sample. Previously kept examples are explicitly overwritten, so no correction example needs to be repeated.
-3. With |K| ≤ r, SC05 gives a no-auxiliary-information bound of 15(r + 8t) + 3. In particular, r=t=Ad gives a global linear bound (135A+3)d after treating d=0 separately.
-4. A stronger local exact-test alternative suffices: every subsample of at most 4(t+1) labels can be fitted by some member of the pool. A greedy elimination argument turns failure of 3/4-agreement into a short inconsistent witness.
+## 如何复验 / Reproduction
 
-These are verified in [SampleCompressionWeakPool.lean](SampleCompressionWeakPool.lean), [SampleCompressionLocalTrace.lean](SampleCompressionLocalTrace.lean), and [SampleCompressionTraceSelector.lean](SampleCompressionTraceSelector.lean).
+### Lean 4.36.0 本地套件（SC01–03、SC05、SC06）
 
-**Remaining precise target:** prove `FiniteSelectableWeakTrace` (or another sufficient linear construction) for arbitrary finite binary VC classes. The general theorem is not yet established.
+需要 Git、Python 3.10+、elan。首次运行：
 
-### 3.2 Actual constructions and obstructions
+    lake exe cache get
+    python fetch_upstream.py
+    python replay_sc06.py
 
-- [SampleCompressionVCOneWeakTrace.lean](SampleCompressionVCOneWeakTrace.lean): every fixed trace system of a VC≤1 class admits a weak law selected by at most **4** labeled seed points, using laminar maximal disagreement sets.
-- [SampleCompressionSmallSupportWeakTrace.lean](SampleCompressionSmallSupportWeakTrace.lean): bounded-support classes in every dimension admit a seed of at most **4d** points, using four saturated supports.
-- [SampleCompressionGreedyWeakTrace.lean](SampleCompressionGreedyWeakTrace.lean): an arbitrary class with a bounded-error initial version space admits a seed of size |K₀|+4r; this includes **every subclass** of the bounded-support class (4d), without assuming downward closure.
-- [SampleCompressionAdaptivePool.lean](SampleCompressionAdaptivePool.lean): an already compressible baseline class plus r sample-specific disagreements yields a candidate pool and a no-bits bound 12(r+k)+3.
-- [SampleCompressionAdaptivePoolObstruction.lean](SampleCompressionAdaptivePoolObstruction.lean): a single global lower-VC approximate baseline cannot generally halve dimension, even with improper baselines.
-- [SampleCompressionHalvingRemainder.lean](SampleCompressionHalvingRemainder.lean): disjoint seed/remainder composition improves the hypothetical linear halving constant to (30(A+1)+3)d.
-- [SampleCompressionDimensionHalving.lean](SampleCompressionDimensionHalving.lean) and [SampleCompressionSeedResearch.lean](SampleCompressionSeedResearch.lean): raw version-space conditioning and bounded exact intersection breadth have formal counterexamples.
+在已有 Lean/Mathlib 环境中：
 
-### 3.3 Follow-up: obstructions, quotient reduction and finite tests (25 December 2026)
+    python replay_sc06.py --lean-project /path/to/lean-project --upstream-dir /path/to/SC05-source
 
-- [SampleCompressionCertifiedBlocks.lean](SampleCompressionCertifiedBlocks.lean) proves a sufficient four-block certificate criterion even when the full error sets are arbitrarily large.
-- [SampleCompressionCertifiedStarObstruction.lean](SampleCompressionCertifiedStarObstruction.lean) proves the universal version of that exact-disjointness condition **false already at VC dimension ≤2**. It is not a counterexample to linear sample compression.
-- [SampleCompressionSparseTrace.lean](SampleCompressionSparseTrace.lean) proves that, after an initial seed, if each sample point is misclassified by at most q distinct full-sample traces, then at most **4q** further seed points suffice. [SampleCompressionDualFrequency.lean](SampleCompressionDualFrequency.lean) applies this to arbitrary star-class samples: **9** seed points suffice for every fixed trace system.
-- [SampleCompressionWeightedTraceTests.lean](SampleCompressionWeightedTraceTests.lean) proves that failure of a 3/4 pointwise weak law for at most 2^t candidates has an explicit list witness of length **16(t+1)** on which all candidates have <7/8 agreement. This uses integer multiplicative weights rather than real-valued minimax.
-- [SampleCompressionPullbackTrace.lean](SampleCompressionPullbackTrace.lean) proves that duplicating coordinates preserves the robust weak-trace budget. [SampleCompressionReplicatedPrimalDualObstruction.lean](SampleCompressionReplicatedPrimalDualObstruction.lean) shows that an arbitrary bound on both raw row error size and raw per-column error multiplicity can fail simultaneously, even at VC≤2, although the example admits an eight-point robust weak seed.
-- [SampleCompressionIrredundantTrace.lean](SampleCompressionIrredundantTrace.lean) and [SampleCompressionSelectablePullback.lean](SampleCompressionSelectablePullback.lean) prove that both the robust and the original selectable finite weak-trace targets are unchanged by restricting to domains without duplicate evaluation columns. The constant does not increase.
+仅复验本地 SC05 接口及其基础依赖可使用 python replay_sc06.py --through SC05。Windows PowerShell 也可使用根目录的 ReplaySC06.ps1、ReplaySC05Upstream.ps1。原始 SC05 文件由下载脚本验证 SHA-256 后读取，不在仓库中重新分发。Lean 重放按照 manifest 合并声明，做已记录的机械 API 兼容处理，并使用 -DwarningAsError=true。源文件的目录是研究归类，而非额外的 Lean 命名空间；以重放脚本为正式检验入口。
 
-**Updated research target:** `FiniteIrredundantSelectableTrace` is equivalent to `FiniteSelectableWeakTrace`, which is sufficient for the original conjecture. The two-sided exact block strategy has been refuted as a universal criterion. Neither the sparse-row nor sparse-column sufficient condition exhausts arbitrary VC classes. The general linear construction remains open.
+[最新完整重放记录](audit/SC06/logs/SC06-local-replay.log)（无 sorryAx）。
 
-### 3.4 Finite selectable-trace feasibility oracle
+### SC04 固定原始版本（Lean 4.30.0 / Linux）
 
-[trace_feasibility.py](trace_feasibility.py) builds a finite mixed-integer model for one selector shared across **all realizable partial samples**, not merely the full labelings. A positive solver result is accepted only after independent exact rational verification of the chosen representatives, seed, and per-point errors for every sample. Numerical infeasibility is **not** reported as a formal proof.
+    bash ReplaySC04Pinned.sh
 
-Two exact feasible certificates were obtained:
+该脚本核验 Li 原始档案、Zhou–Rong–Lin 原始源文件及项目适配文件的哈希，使用原始环境重放。已验证的 166 模块日志与本项目无条件二次定理见 [SC04 审计目录](audit/SC04-pinned/)。本地快照的 Mathlib 版本与原始 SC04 环境分开固定。
 
-| Instance | VC dim. | Seed budget | Realizable partial samples checked |
-|---|---:|---:|---:|
-| Star class on 3 vertices (6 distinct columns) | 2 | 1 | 226 |
-| Thresholds on 4 points | 1 | 1 | 48 |
+### 有限实验
 
-The certificates are [stars](audit/stars-v3-budget1-certificate.json) and [thresholds](audit/thresholds-n4-budget1-certificate.json); [search log](audit/SC06-finite-search.log).
+    python experiments/verify_all.py
 
-```sh
-# Requires SciPy (with scipy.optimize.milp).
-python trace_feasibility.py --case stars --n 3 --budget 1 --output certificate.json
-python trace_feasibility.py --verify certificate.json
-```
+此命令无需求解器，独立检查已保存的有限证书。若要重新求解有限问题：
 
-The two positive finite instances do not imply a general bound or constitute a Lean proof of the open conjecture.
+    python -m pip install -r experiments/requirements.txt
 
+详细命令和各证书的语义见 [实验说明](experiments/README.md)。
 
-### 3.5 Small-budget exact characterization, strict selector gap, and product closure
+## 主要来源 / References
 
-- [SampleCompressionSmallPool.lean](SampleCompressionSmallPool.lean): for a pool of at most four candidates, a 3/4 pointwise weak law is equivalent to either an exact fitting row or four rows whose error sets are pairwise disjoint.
-- [SampleCompressionSmallBudgetObstruction.lean](SampleCompressionSmallBudgetObstruction.lean): a four-coordinate class with six rows (bitmasks 3, 4, 9, 10, 12, 15) has no selectable one-seed weak trace system. Its 78-node finite refutation is checked by a **proved-sound Lean checker** under kernel reduction, with no solver axiom.
-- [SampleCompressionPriorityGap.lean](SampleCompressionPriorityGap.lean) and [SampleCompressionSmallExactGap.lean](SampleCompressionSmallExactGap.lean): the same class has **exact VC dimension 2 and optimal selectable seed budget 2**. Every fixed global first-representative order nevertheless fails at budget 2. The per-key selector table is verified on all finite samples in Lean; the ordered failure has a direct proof using four private three-point samples. This separates the two formulations at a specified budget, not at all possible linear constants.
-- [SampleCompressionProductTrace.lean](SampleCompressionProductTrace.lean): independent products over disjoint coordinate domains preserve selectable weak trace with **additive seed budgets**. VC upper bounds also add, and shattered sets combine. In particular, independent products of two finite VC≤1 classes have an eight-point weak trace seed.
+- S. Floyd and M. Warmuth, *Sample Compression, Learnability, and the Vapnik–Chervonenkis Dimension*, [DOI](https://doi.org/10.1007/BF00993552).
+- S. Moran and A. Yehudayoff, *Sample Compression Schemes for VC Classes*, [arXiv](https://arxiv.org/abs/1503.06960).
+- Qiaoshu Li, *Entropy estimates for sample compression in binary concept classes*, [Zenodo v1.0.0](https://doi.org/10.5281/zenodo.25236907).
+- Jianghong Zhou, Hao Rong, Chen Lin, *Length-Sensitive Sample Compression for Finite VC Classes*, [arXiv:2612.25653v1](https://arxiv.org/abs/2612.25653v1).
+- Yang Cai et al., *Near-Quadratic Sample Compression for All VC Classes*, [arXiv:2611.25011v1](https://arxiv.org/abs/2611.25011v1).
 
-The new [exact Boolean oracle](trace_discrete_oracle.py) for seed budgets 0–2 uses independently checkable finite UNSAT trees, rather than a floating solver certificate. [The six-row UNSAT tree](audit/discrete-n4-budget1-unsat.json), [two-seed SAT certificate](audit/discrete-hardclass-budget2-sat.json), [fixed-order exhaustive checker](trace_priority_separation.py), and [exact-fit table certificate](audit/priority-gap-exact-fit-certificate.json) are available. See [verified log](audit/SC06-discrete-search.log). The latter independently checks all 62 realizable partial samples and all 720 global orders.
-
-In the exploratory search, all 215 tested irredundant VC≤2 classes on three columns admitted budget 1. A four-column budget-1 obstruction was found as above. Among the tested VC≤2 classes with budget 2 on four, five, and six columns (74, 65, and 35 respectively), no obstruction was found. These latter runs are finite exploratory evidence only, not universal claims.
-
-### 3.6 Common subseeds: strict multi-list benefit, general obstruction, and VC1 rescue
-
-- [SampleCompressionCommonSubseed.lean](SampleCompressionCommonSubseed.lean) formalizes fixed lists per trace cell and the union of learner lists over all subsets of one common seed. A key of at most r points with at most 2^t outputs per training subset gives a pool of at most 2^(r+t) candidates and a no-bits bound 15(r+8(r+t))+3, provided the pool supports a 3/4 pointwise law. The unrestricted finite common-subseed assertion is equivalent to the original linear conjecture.
-- [SampleCompressionOrientedLearner.lean](SampleCompressionOrientedLearner.lean) and [SampleCompressionSubseedObstruction.lean](SampleCompressionSubseedObstruction.lean) construct an explicit obstruction **for every key budget k, already with VC dimension exactly one**: a deterministic, improper one-example learner has the 3/4 guarantee for every weighted constant-label sample, but its pool over the subsets of every common key of at most k points fails even WeakOn for the full sample. This disproves the generic black-box fixed-learner sparsification implication, not the conjecture or the existence of a better learner.
-- [SampleCompressionProperSubseed.lean](SampleCompressionProperSubseed.lean) proves a matching positive structural result: **every proper consistent learner for a finite VC≤1 class admits a common seed of at most three points**, obtaining either an exact fitting row or four outputs with disjoint errors. The single-error-blocker lemma and the greedy construction are independently formalized.
-- [trace_list_oracle.py](trace_list_oracle.py) searches for uniform per-cell lists whose candidates fit each sample exactly. [The two-per-cell certificate](audit/list-hardclass-budget1-cap2.json) independently verifies all 62 realizable partial samples of the earlier six-row obstruction with a **one-point key**. [SampleCompressionListGap.lean](SampleCompressionListGap.lean) independently proves the complete table and the strict gap in Lean by kernel checking. The previous one-representative system cannot attain this budget, even weakly.
-
-See [the construction and proofs](SC06CommonSubseedNotes.md). This narrows the direction to structured, preferably proper consistent learners, or adaptive approximate blockers, rather than arbitrary weak learner sparsification. General VC dimension ≥2 and the original linear conjecture remain open.
-
-
-### 3.7 Proper learners: sharp sparse bound, pair-overlap control, and the ensemble barrier
-
-- [SampleCompressionSparseLearner.lean](SampleCompressionSparseLearner.lean) improves the common key to |K0|+3r for any proper consistent learner after an initial seed with at most r remaining errors per output. For subclasses of d-sparse supports the bound is 3d.
-- [SampleCompressionSparseLearnerTight.lean](SampleCompressionSparseLearnerTight.lean) proves **exact optimum 3d** for an explicit fixed globally proper consistent learner on a finite VC=d sparse class and a full negative sample. In particular, the common-seed lower bound is six at VC=2; it is not a lower bound for unrestricted sample compression.
-- [SampleCompressionPairOverlap.lean](SampleCompressionPairOverlap.lean) permits two mistakes per point among eight outputs and bounds the key by |K0|+7+21r when distinct errors intersect in at most r points after K0. [SampleCompressionLineLikeLearner.lean](SampleCompressionLineLikeLearner.lean) derives VC≤r+1 and key≤7+21r for classes whose distinct positive supports intersect in at most r points. This gives **28 points for the line-like VC≤2 case** without bounding individual support size.
-- [SampleCompressionProperEnsemble.lean](SampleCompressionProperEnsemble.lean) proves the exact ensemble-to-common-seed interface (the union of n training subsets of size s costs ≤ns) and the primal/dual loss-family VC bounds in the local model. [SampleCompressionStrongLaw.lean](SampleCompressionStrongLaw.lean) derives a 7/8 pointwise integer law from universal 15/16 weighted-multiset agreement, and proves a half-mass concentration sufficient condition.
-- [SampleCompressionMassObstruction.lean](SampleCompressionMassObstruction.lean) proves an exponential ensemble-support obstruction for arbitrary fixed proper learners, even when each strong-law row is reachable with one training example. With VC≤2k+2, no ensemble of ≤2^k distinct rows trained on sets of ≤2^k points has a weak law in the constructed example. This does not rule out a common key of O(d), whose subsets can encode exponentially many candidates.
-
-[proper_priority_oracle.py](proper_priority_oracle.py) verifies exact common-key optima 6 for sparse VC2, 5 for one order-two projective plane priority, and 6 for one order-three priority; in 20 tested order-three priorities the optimum was 5 or 6. The integer certificates are in audit/. [Full proof notes and revised research plan](SC06ProperLearnerPlan.md). The classical epsilon-net/dual-approximation route yields a coarse finite bound for arbitrary proper VC2 learners; local Lean verifies its integer-law, dual-VC and ensemble interfaces, not the external sampling estimates. The general linear target remains open.
-
-
-### 3.8 Decoder-known probability priors and relative-entropy correction
-
-- [SampleCompressionPriorLaw.lean](SampleCompressionPriorLaw.lean) proves that a 3/4 pointwise law within B bits of KL divergence of a fixed seed-dependent prior requires at most **6B correction labels**, independent of the candidate support size. A seed of r points and such a prior yield a no-side-information compression bound **15(r+6B)+3**. The unrestricted uniform finite prior formulation is equivalent to the original linear conjecture.
-- [SampleCompressionPriorMenu.lean](SampleCompressionPriorMenu.lean) proves the KL bound for a fixed mixture of at most 2^B baseline laws, and a zero-KL test for the earlier exponential-support example: its uniform row prior already fits the all-negative sample, with no correction. It also gives a necessary lower bound on the prior's mass of correct rows at every point.
-- [SC06PriorLawNotes.md](SC06PriorLawNotes.md) presents the precise new target and a paper counterexample to the naive uniform raw version-space prior at VC≤2. The class construction is not claimed to be Lean-checked, but its necessary KL-mass inequality is.
-
-The remaining task is to design fixed seed-dependent priors with linear seed and KL radius for arbitrary classes; large candidate populations alone are no longer a decoding obstacle.
-
-
-## 4. Reproduce / 复现
-
-### Lean 4.36.0 local proof suite (SC01–03, SC05, SC06)
-
-Prerequisites: Git, Python 3.10+, elan, Lean 4.36.0, and the pinned Mathlib cache.
-
-```sh
-lake exe cache get
-python fetch_upstream.py
-python replay_sc06.py
-```
-
-The upstream downloader obtains the six original SC05 Lean modules from arXiv and checks SHA-256 before use. The replay applies only explicitly documented 4.30-to-4.36 mechanical API renames in memory and concatenates the local declarations in dependency order. The saved sources are not changed. It uses `-DwarningAsError=true`.
-
-The complete local suite was replayed with exit code 0, no warnings and no sorryAx. See [audit/SC06-local-replay.log](audit/SC06-local-replay.log).
-
-An existing environment can be reused:
-
-```sh
-python replay_sc06.py --lean-project /path/to/lean-project --upstream-dir /path/to/original-anc-files
-```
-
-Pinned Mathlib commit: `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`.
-
-### Lean 4.30.0 original proof and local quadratic adapter (SC04/SC05)
-
-```sh
-bash ReplaySC04Pinned.sh
-```
-
-The wrapper downloads and verifies the original Li archive and Zhou–Rong–Lin companion sources, then runs the original verifier and verifies our adapter against the actual compiled upstream declarations. This replay uses Lean 4.30.0 and Mathlib `c5ea00351c28e24afc9f0f84379aa41082b1188f`.
-
-See [audit/SC04ReplayProvenance.md](audit/SC04ReplayProvenance.md), [original verifier log](audit/SC04-original-joint-replay.log) and [local target log](audit/SC04-local-project-pinned.log). The original 166-module joint declaration replay completed successfully; the two local unconditional target declarations use only the standard Lean axioms `propext`, `Classical.choice`, and `Quot.sound`.
-
-## 5. Sources and attribution / 参考资料
-
-- S. Floyd and M. Warmuth, **Sample Compression, Learnability, and the Vapnik–Chervonenkis Dimension**, Machine Learning 21, 269–304 (1995), [DOI](https://doi.org/10.1007/BF00993552).
-- Qiaoshu Li, **Entropy estimates for sample compression in binary concept classes**, v1.0.0, [Zenodo DOI](https://doi.org/10.5281/zenodo.25236907), [original archive](https://zenodo.org/api/records/25236907/files/Entropy-estimates-v1.0.0.zip/content). SHA-256: `a3cac690b3a56a1b30d972255b1c456996b4d048a86ab944eb2e325d369cb3d5`.
-- Jianghong Zhou, Hao Rong, Chen Lin, **Length-Sensitive Sample Compression for Finite VC Classes**, [arXiv:2612.25653v1](https://arxiv.org/abs/2612.25653v1), [ancillary proof files](https://arxiv.org/src/2612.25653v1/anc). Proposition 11 is the SC05 bit-elimination input.
-- [Goldbach: research proposal #13910](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/13910).
-
-The upstream archives and third-party source files are intentionally fetched from the authors' own publication endpoints rather than republished here. The local mathematics and Lean development used AI-assisted research and proof engineering. No external submission or acceptance is implied.
-
-**Last verified:** 2026-12-25.
-
+更多出处与结果边界见 [完整研究记录](docs/RESEARCH_LOG.md)。本站记录 AI 辅助数学研究与形式化进展，不代表外部接受或一般猜想已解。

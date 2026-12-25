@@ -26,7 +26,8 @@ foreach ($f in $expected.Keys) {
     $_ -creplace '\bif_pos\b','ite_eq_left' -creplace '\bif_neg\b','ite_eq_right' -creplace '\bdif_pos\b','dite_eq_left' -creplace '\bdif_neg\b','dite_eq_right' -replace 'Mathlib.Data.Prod.Lex','Mathlib.Order.Prod.Lex.Basic'
   }
 }
-foreach ($f in @('SampleCompression.lean','SampleCompressionCombinatorial.lean','SampleCompressionSideInformation.lean','SampleCompressionCompactness.lean','SampleCompressionFiniteTransport.lean','SampleCompressionUpstreamAdapter.lean')) {
+$manifest = Get-Content -LiteralPath (Join-Path $ProjectRoot 'proofs/replay_manifest.json') -Raw -Encoding utf8 | ConvertFrom-Json
+foreach ($f in $manifest.sc05_prefix) {
   $all += Get-Content -LiteralPath (Join-Path $ProjectRoot $f) -Encoding utf8
 }
 # Concatenate declarations in dependency order, retaining all Mathlib imports.

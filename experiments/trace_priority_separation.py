@@ -32,7 +32,7 @@ def first_pool(order,k):
             result.append(i)
     return result
 
-def main():
+def main(write_certificate=True):
     ss=samples(ROWS,4)
     keys=sorted({k for s in ss for k in seeds(s,2)})
     reps={keystr(k):POOLS[k[0]] for k in keys}
@@ -46,9 +46,10 @@ def main():
         solutions[keystr(s)]={"key":list(k),"weights":[[i,1,1]]}
     cert={"n":4,"rows":ROWS,"budget":2,"representatives":reps,"solutions":solutions}
     verify_certificate(cert)
-    out=Path(__file__).resolve().parent/"audit"/"priority-gap-exact-fit-certificate.json"
-    out.parent.mkdir(exist_ok=True)
-    out.write_text(json.dumps(cert,indent=2)+"\n",encoding="utf-8")
+    out=Path(__file__).resolve().parent.parent/"audit"/"SC06"/"certificates"/"priority-gap-exact-fit-certificate.json"
+    if write_certificate:
+        out.parent.mkdir(parents=True,exist_ok=True)
+        out.write_text(json.dumps(cert,indent=2)+"\n",encoding="utf-8")
     counts=[0]*len(WITNESSES)
     norders=0
     for order in permutations(range(len(ROWS))):

@@ -1,0 +1,5 @@
+# Search environments used to create the recorded certificates.
+# Exact certificate verification itself uses the Python standard library.
+numpy==2.3.4
+scipy==1.18.1
+z3-solver==5.5.0.0

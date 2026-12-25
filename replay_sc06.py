@@ -1,63 +1,15 @@
 #!/usr/bin/env python3
 """Replay all standalone local theorems under Lean 4.36.0."""
 import argparse
+import json
 import pathlib
 import re
 import subprocess
 from fetch_upstream import SHA256, verified
 
 ROOT = pathlib.Path(__file__).resolve().parent
-FILES = [
-    "SampleCompression.lean",
-    "SampleCompressionAudit.lean",
-    "SampleCompressionCombinatorial.lean",
-    "SampleCompressionSideInformation.lean",
-    "SampleCompressionSideInformationPartial.lean",
-    "SampleCompressionCompactness.lean",
-    "SampleCompressionFiniteTransport.lean",
-    "SampleCompressionUpstreamAdapter.lean",
-    "SampleCompressionVCOne.lean",
-    "SampleCompressionSeedResearch.lean",
-    "SampleCompressionDimensionHalving.lean",
-    "SampleCompressionHalvingFinite.lean",
-    "SampleCompressionAdaptivePool.lean",
-    "SampleCompressionAdaptivePoolObstruction.lean",
-    "SampleCompressionHalvingRemainder.lean",
-    "SampleCompressionWeakPool.lean",
-    "SampleCompressionLocalTrace.lean",
-    "SampleCompressionTraceSelector.lean",
-    "SampleCompressionVCOneWeakTrace.lean",
-    "SampleCompressionSmallSupportWeakTrace.lean",
-    "SampleCompressionGreedyWeakTrace.lean",
-    "SampleCompressionCertifiedBlocks.lean",
-    "SampleCompressionCertifiedStarObstruction.lean",
-    "SampleCompressionSparseTrace.lean",
-    "SampleCompressionDualFrequency.lean",
-    "SampleCompressionWeightedTraceTests.lean",
-    "SampleCompressionPullbackTrace.lean",
-    "SampleCompressionReplicatedPrimalDualObstruction.lean",
-    "SampleCompressionIrredundantTrace.lean",
-    "SampleCompressionSelectablePullback.lean",
-    "SampleCompressionSmallPool.lean",
-    "SampleCompressionSmallBudgetObstruction.lean",
-    "SampleCompressionPriorityGap.lean",
-    "SampleCompressionProductTrace.lean",
-    "SampleCompressionSmallExactGap.lean",
-    "SampleCompressionCommonSubseed.lean",
-    "SampleCompressionOrientedLearner.lean",
-    "SampleCompressionSubseedObstruction.lean",
-    "SampleCompressionProperSubseed.lean",
-    "SampleCompressionListGap.lean",
-    "SampleCompressionSparseLearner.lean",
-    "SampleCompressionPairOverlap.lean",
-    "SampleCompressionSparseLearnerTight.lean",
-    "SampleCompressionLineLikeLearner.lean",
-    "SampleCompressionProperEnsemble.lean",
-    "SampleCompressionStrongLaw.lean",
-    "SampleCompressionMassObstruction.lean",
-    "SampleCompressionPriorLaw.lean",
-    "SampleCompressionPriorMenu.lean",
-]
+MANIFEST = json.loads((ROOT / "proofs" / "replay_manifest.json").read_text(encoding="utf-8"))
+FILES = MANIFEST["local_replay"]
 RENAMES = {"if_pos": "ite_eq_left", "if_neg": "ite_eq_right",
            "dif_pos": "dite_eq_left", "dif_neg": "dite_eq_right"}
 
@@ -65,7 +17,13 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--lean-project", type=pathlib.Path, default=ROOT)
     p.add_argument("--upstream-dir", type=pathlib.Path, default=ROOT / "SC05Upstream20261225")
+    p.add_argument("--through", choices=("SC05", "SC06"), default="SC06")
+    p.add_argument("--list", action="store_true", help="print selected local proof paths")
     args = p.parse_args()
+    files = FILES if args.through == "SC06" else MANIFEST["sc05_prefix"]
+    if args.list:
+        print("\n".join(files))
+        return
     lines = []
     for name, digest in SHA256.items():
         path = args.upstream_dir / name
@@ -75,7 +33,7 @@ def main():
             source = re.sub(r"\b" + old + r"\b", new, source)
         source = source.replace("Mathlib.Data.Prod.Lex", "Mathlib.Order.Prod.Lex.Basic")
         lines.extend(source.splitlines())
-    for name in FILES:
+    for name in files:
         lines.extend((ROOT / name).read_text(encoding="utf-8").splitlines())
     imports = list(dict.fromkeys(line for line in lines if line.startswith("import Mathlib")))
     body = [line for line in lines if not line.startswith("import ")]

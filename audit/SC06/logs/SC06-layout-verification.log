@@ -1,0 +1,9 @@
+Repository layout verification (2026-12-25)
+- 51 proof files, 49 local replay entries; all proof contents preserved across the move.
+- SC04 pinned adapter SHA-256: 80723745554b75da17071339ba401426ed7b2185473f1ee204b7aeffb714b1ea (unchanged).
+- Local Markdown links: checked across 12 Markdown files.
+- Python full SC06 replay with the pinned Mathlib and original SC05 hashes: exit 0, no warning, no sorryAx.
+- PowerShell full SC06 replay: exit 0, no warning, no sorryAx.
+- PowerShell SC05 replay: exit 0.
+- SC04 Bash wrapper: shell syntax checked; original 166-module full replay was not repeated for this path-only reorganization.
+- All 10 finite certificate files verified and all 720 fixed global priority orders independently checked.

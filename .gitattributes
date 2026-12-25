@@ -4,5 +4,5 @@
 *.sh text eol=lf
 *.ps1 text eol=lf
 *.md text eol=lf
-SC04LocalProjectPinned.lean -text
-audit/*.log -text
+proofs/SC04-quadratic/SC04LocalProjectPinned.lean -text
+audit/**/*.log -text
