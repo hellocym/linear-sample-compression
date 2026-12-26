@@ -228,3 +228,71 @@ The finite 48(B+1)-tuple prior test gives all weighted tails with one extra bit;
 ## 13. Exact shared-prior synthesis and proper seed capacity (2026-12-26)
 
 Exact eight/nine-point tail tests enable rational shared-key synthesis. The weighted-gap class has r=1,B=1 covering 4016 partial samples, while B=0 has a seven-sample Hall obstruction. Eight one-hot rows give a genuine r=0,B=3 tail prior versus exact B>=4. General proper sparse-support seed capacity excludes domain-independent B when r<d, even for KL weak priors. See [proof and scope](SC06SharedTailSynthesis.md).
+
+## 14. Fixed-size tests, adaptive trees and sharp threshold products (2026-12-26)
+
+The prior need only pass unweighted residual tests on floor(11B/5)+1 distinct examples for a bound of 12(r+floor(11B/5))+3. A 40-point VC-one example separates this test from weighted tails at fixed parameters, even with improper predictors. The separation uses a counting argument checked with integer arithmetic. Lean verifies that signed scores are equivalent to excluding deep adaptive trees per key. It also verifies that product thresholds force at least d retained points for any fixed bit budget on sufficiently large domains, and admit d-point compression. The construction of a linear tree cover for arbitrary VC classes remains open. See [proof and scope](SC06Shell.md).
+
+## 15. Recoverable keys and disagreement grids (2026-12-26)
+
+Stable choice removes marker bits for triggers, disagreement pivots and positive generators. Conjunction with a meet-closed VC-d factor costs at most d extra points. For every d at least four and every finite query budget, a VC-d grid admits d-point compression while the full version space on disagreements can retain VC dimension d for every baseline. Monotone levels also give arbitrary residual tree depth. Lean verifies these statements. See [proof, quantifiers and limitations](SC06StableGrid.md).
+
+## 16. Shattered-subset matching and global seed counts (2026-12-26)
+
+Local indicator spans yield Hall matching for every linearly independent family, ruling out the SC01 pairwise-conflict obstruction at budget d. A peeling condition suffices for global encoding. Prefix lists yield ordinary d-point compression and an alternative one-point scheme with d bits. For fixed residual depth m the constructed VC-d classes with N hypotheses require at least a constant times N^(2^d−1) distinct nonempty seed domains, even with no bound on single seed size. This rules out general peeling with the original class as reference for d at least two. It leaves general linear compression open. See [proofs and limits](SC06ShatteredHall.md).
+
+## 17. Unbounded single-coordinate recursion at VC two (2026-12-26)
+
+Lean verifies a recursive budget condition sufficient for ordinary compression. For each k a finite four-branch class of VC dimension at most two fails that budget at k but admits a symmetric two-point decoder for all partial samples. This separates the specified recursion from the compression objective. See [recurrence and proof](SC06PivotDepth.md).
+
+## 18. Path reuse and dual column bounds (2026-12-26)
+
+A recursive two-point invariant allows arbitrarily many routing decisions to share the same retained examples. Supported layouts give ordinary compression of size 2d. For t rows of cost at most k a single layout gives at most 6tk+1 column patterns. Even allowing arbitrary input maps and common input-dependent label flips per layout, m layouts covering n vertex stars must satisfy n ≤ (24k+2)m. The stars have VC dimension at most two and ordinary two-point compression. See [proof and scope](SC06PathReuse.md).
+
+## 19. Exact compression of partial block samples and a direct VC lower bound on completions (2026-12-26)
+
+For each finite visibility graph, sufficiently long blocks have optimal partial-sample compression size equal to the maximum domination number of an induced subgraph. The lower bound allows any fixed finite auxiliary alphabet. Explicit graphs give unbounded compression cost at partial VC dimension at most one. For all sufficiently long blocks, every total class realizing even just the one-hot rows has VC dimension at least the same graph parameter. Lean verifies the finite product Ramsey argument, private-coordinate shattering and the resulting ordinary d-point scheme for this partial family. General samples produced by the total extension remain outside this scheme. See [proof, thresholds and limitations](SC06HiddenBlock.md).
+
+## 20. Independent probes and total Boolean compositions (2026-12-26)
+
+Under an independent-probe hypothesis and a local candidate bound for edges wider than the probe alphabet, arbitrary overlapping Boolean compositions of r-point compressible classes admit ordinary compression of size 120rd. Here d bounds the VC dimension of the probe reference class. The proof uses permutations to generate factorially many traces on disjoint coordinate groups, then charges the logarithm of the number of local messages via a telescoping sum. In particular, full-mask equality queries over a finite alphabet of at least three symbols admit ordinary 120d compression when the gate distinguishes zero hits from each one-hit input. These are total classes. No general representation theorem is established. See [proof and exact hypotheses](SC06ProbeCompression.md).
+
+## 21. Worst-case VC dimension and compression for fixed input dependencies (2026-12-26)
+
+Fix any domain, a finite set of factors and the factors visible to each input. Allow arbitrary input-dependent Boolean gates. With local VC dimension at most r, the worst VC dimension lies between Dᵣ/64 and 8Dᵣ. With local ordinary compression size at most r, the worst ordinary compression size lies between Dᵣ/384 and 124Dᵣ. The parameter Dᵣ uses only the incidence relation and r. The lower bound uses randomly ordered thresholds on disjoint parts of the input and a finite rational collision estimate. All other assumptions on probes or local list sizes have been removed for this worst-case comparison. Two models with identical local classes and essential coordinates can have VC dimensions 1 and n on the same n inputs. The unrestricted conjecture remains open. See [proof and quantifiers](SC06SupportRank.md).
+
+## 22. Priority compression and a square-root dependence on the logarithm of the class size (2026-12-26)
+
+For a class with N binary hypotheses on an arbitrary domain, VC dimension at most d and N at most 2^(rL), ordinary labeled compression uses at most 32dr+6L points. In particular N ≤ 2^(dt²) gives 38dt points. For a finite domain of size n this also gives O(d sqrt(1+log(n/d))) when 1 ≤ d ≤ n. On a finite domain one can order the labeled k-subsets. An obstruction to the required order is closed under all deletions and both new labels. Its stationary law balances signed products, and a double-sampling argument finds a 32d-point subset that shrinks the current candidate family exponentially. Fixing that subset preserves the obstruction at the reduced budget. The size dependence remains. See [proof, local obstruction and limits](SC06Exchange.md).
+
+## 23. Conditional compression by local splitting, two-answer stars and weighted tests (2026-12-26)
+
+For a projection on t inputs, fewer than 3t additional labeled points suffice to stabilize its trace count against all remaining single-point restrictions in an exchange family. This confines future moves to a region with low initial splitting and high conditional splitting. A bound of 4t+s follows if no such region supports both a star of size greater than s with a common two-answer extension and more than 2^(rL) local traces, where s ≥ 32dr+6L. This gives a conditional 58d bound on arbitrary domains. A separate recursive condition recovers one-point compression for VC dimension at most one. Weighted deletion tests and finite examples show where the individual approaches stop. See [theorems, proofs and examples](SC06Zone.md).
+
+## 24. Recursive tests and the cost of a fixed order (2026-12-26)
+
+For every K, one finite class of VC dimension at most two passes all weighted and star tests up to K while admitting ordinary compression to four points. A sufficient criterion uses adaptive depth on a common set of inputs. Two disjoint copies fail this criterion at arbitrarily large budgets and still compress to eight points. See [construction and proof](SC06ExchangeDepth.md).
+
+On finite domains the minimum fixed-priority budget adds exactly under independent products of nonempty classes. A ten-row pentagon has VC dimension two, ordinary labeled compression size exactly two even with improper decoding, and fixed-priority size exactly three. Its n-fold product has VC dimension 2n, ordinary compression size at most 2n and fixed-priority size exactly 3n. This rules out a universal d plus constant bound for fixed priorities. The general linear compression conjecture remains open. See [decoder, lower bounds and product proof](SC06PriorityGap.md).
+
+## 25. Worst-case compression per copy under independent repetition (2026-12-26)
+
+For a nonempty finite binary class on a finite domain, a discounted covering linear program computes the asymptotic number of points per copy, for either ordinary or proper decoding. The proof uses a product dual bound and constructs one deterministic decoder by a probabilistic argument over empirical frequencies of the partial samples. For the pentagon the ordinary rate lies strictly between 0.66748 and 0.66749. The proper rate lies strictly between 0.70159 and 0.70160. At 60 copies even proper decoding needs at most 54 points. The general argument is a [paper proof](SC06PowerRate.md). The [exact verifier](../experiments/pentagon_rate.py) checks 60 rational controls, the two dual polynomials, interval comparisons and the finite 60-copy estimate. These statements go beyond the current Lean replay.
+
+## 26. From compression of independent copies to a single sample (2026-12-26)
+
+For n positive, an ordinary scheme of total size rn on n independent copies of H gives a single-copy scheme of size 16(6r+b+10) if the input domain has at most 2^(2^b) points. On arbitrary domains with at most 2^(2^b) classifiers, the resulting budget is 16(12r+b+13), or 16(6r+b+d+13) given VC dimension at most d. No restriction on cross-block dependence of the joint decoder is needed.
+
+The Lean proof derives discounted covers from the product scheme by a finite minimax argument. Padding a short key with observed examples and mixing over lengths enables deterministic rounding. A converse supplies a fixed distribution on partial samples on which all joint decoders limited to rn points have exponentially small success if the input-size condition holds and the stated single-copy budget fails. A compactness argument also covers possible obstructions on infinite domains. See [proof, constants and scope](SC06OneShot.md). The general linear conjecture still requires a universal bound and control of the domain-size term.
+
+## 27. A single randomized decoder for all example weights and accuracies (2026-12-26)
+
+On finite domains, a joint ordinary scheme averaging at most r retained points per copy gives a common table of output distributions. For every weighted realizable sample and integer D at least two, some key of at most 32r observations yields weighted error at most 1/D with probability at least D^(-256r). The decoder receives only the key. Conversely, if both the key size and the confidence exponent are at most r, and the domain size is at most 2^(2^b), one ordinary deterministic scheme needs at most 16(36r+b+10) points. These statements use positive integer r.
+
+The Lean proofs use a training subset that tests every short key at once, and a decoder that overwrites all received labels after guessing a submessage. Tables designed separately at each accuracy also suffice after increasing the confidence exponent by two. The constant-factor comparisons to the asymptotic rate additionally use the paper proof of the rate formula. See [statements, proof and remaining questions](SC06KeyLaw.md). Neither a universal linear rate nor a domain-independent deterministic rounding bound is established.
+
+## 28. One iid training law and bounded-length tests (2026-12-26)
+
+For VC dimension at most d with positive d, a single ordinary scheme works on arbitrary domains. If a realizable sample has at most d times 2^t points, its message has at most K(d,t) = 16(384dt+d)+2 points, simultaneously for every positive integer t. Given any probability weights, a possibly different message of the same size bound gives weighted error at most 2^(-t) under the same deterministic decoder. A discrete colorful-face argument selects one training law for all test coordinates. Averaging the prediction scores over all permutations makes the iid training histogram sufficient, and a common decoder removes the count information across all precisions.
+
+On finite domains the discounted agreement condition at budget r implies a family of bounded-length tests, and passing these gives the original condition at budget 3r+1. For each fixed finite class and positive r only finitely many tests remain after two automatic ranges are removed. The statements and conversions have Lean proofs. The length and precision logarithms remain, and converting the tests into a deterministic single-copy scheme still costs a domain term. See the [proof and limitations](SC06Resampling.md).

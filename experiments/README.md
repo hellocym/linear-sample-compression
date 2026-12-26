@@ -14,6 +14,7 @@ Install the recorded search dependencies first: python -m pip install -r experim
 
 | Script | Purpose |
 |---|---|
+| [pentagon_rate.py](pentagon_rate.py) | [60 copies and two asymptotic rates](../docs/SC06PowerRate.md). Default checks 60 rational controls, two dual polynomials and the finite bound. Use --search to regenerate the controls on stdout with SciPy. |
 | [trace_feasibility.py](trace_feasibility.py) | Shared selectable trace pools; exact Fraction check for feasible solutions; numerical MILP infeasibility is not proof |
 | [trace_discrete_oracle.py](trace_discrete_oracle.py) | Small seed budgets 0–2; exact Boolean feasibility and independently checkable UNSAT tree |
 | [trace_list_oracle.py](trace_list_oracle.py) | Fixed lists per trace cell, exact fit on all realizable partial samples |
@@ -53,3 +54,6 @@ Change the architecture for the installed GPU; on Windows the output executable 
 
 - [Exact shared tail oracle](shared_tail_oracle.py): all real sample weights on at most nine coordinates, exact rational shared-key SAT certificates.
 - [Zero-bit obstruction](shared_tail_zero_unsat.py): independent refutation DAG checker for the proper one-key gap9 model.
+- [Fixed-size test separation](shell_separation.py) checks all 41 possible support sizes for arbitrary binary predictions on the 40-point domain. Included in verify_all.py.
+- [Local splitting and weighted deletion examples](zone_examples.py) checks both sides of every split, a complete finite tree, and the four-point deletion inequalities. Included in verify_all.py.
+- [Priority and recursive-test examples](exchange_examples.py) verifies the pentagon on all 176 realizable samples, runs priority elimination, and checks the local block at six sizes. Included in verify_all.py.

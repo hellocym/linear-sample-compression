@@ -2,6 +2,10 @@
 """Verify the complete saved finite certificate inventory without a solver."""
 import json
 from pathlib import Path
+from shell_separation import verify_shell_separation
+from zone_examples import verify_zone_examples
+from exchange_examples import verify_exchange
+from pentagon_rate import verify as verify_pentagon_rate
 from trace_feasibility import verify_certificate
 from trace_discrete_oracle import verify_unsat
 from trace_list_oracle import verify as verify_lists
@@ -20,6 +24,7 @@ from shared_tail_zero_unsat import verify as verify_shared_tail_zero
 ROOT = Path(__file__).resolve().parent.parent / "audit" / "SC06" / "certificates"
 
 CHECKS = {
+    "pentagon-rate.json": verify_pentagon_rate,
     "weighted-tail-gap.json": verify_weighted_tail_gap,
     "slice-multiset-certificate.json": verify_slice_multiset,
     "shared-tail-onehot8-r0-B3.json": verify_shared_tail,
@@ -69,6 +74,9 @@ def main():
             raise RuntimeError(f"certificate failed: {filename}")
         print(f"Verified {filename}")
     verify_priority_orders(write_certificate=False)
+    verify_shell_separation()
+    verify_zone_examples()
+    verify_exchange()
     print(f"Verified {len(CHECKS)} certificates and the fixed-priority exhaustive check")
 
 if __name__ == "__main__":

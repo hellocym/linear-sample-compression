@@ -1,0 +1,89 @@
+Verified two pentagon rate bounds, 60 controls, two duals and the 60-copy estimate
+Verified pentagon-rate.json
+Verified weighted-tail-gap.json
+Verified slice-multiset-certificate.json
+Verified shared-tail-onehot8-r0-B3.json
+Verified shared-tail-gap9-r1-B1.json
+Verified shared-tail-gap9-version-r1-B1.json
+Verified shared-tail-gap9-version-r1-B2.json
+Verified shared-tail-gap9-r1-B0-unsat.json
+Verified common-price-multigate.json
+Verified xor-vc2-tree-batch-n6.json
+Verified xor-vc2-n6.json
+Verified xor-vc2-n7.json
+Verified xor-vc2-n8.json
+Verified xor-vc2-distinct-gap.json
+Verified xor-vc2-same-unsat.json
+Verified stars-v3-budget1-certificate.json
+Verified thresholds-n4-budget1-certificate.json
+Verified discrete-hardclass-budget2-sat.json
+Verified priority-gap-exact-fit-certificate.json
+Verified discrete-n4-budget1-unsat.json
+Verified list-hardclass-budget1-cap2.json
+Verified proper-plane-q2.json
+Verified proper-plane-q3-best.json
+Verified proper-plane-q3.json
+Verified proper-sparse-vc2.json
+Verified prior-clones-uniform-r1-B2.json
+Verified prior-clones-version-r0-B2.json
+Verified prior-clones-version-r1-B0.json
+Verified prior-hard-free-r0-B2.json
+Verified prior-hard-free-r1-B0.json
+Verified prior-hard-free-r2-B0.json
+Verified prior-hard-uniform-r0-B2.json
+Verified prior-hard-uniform-r1-B2.json
+Verified prior-hard-uniform-r2-B1.json
+Verified prior-hard-version-r0-B2.json
+Verified prior-hard-version-r1-B1.json
+Verified prior-hard-version-r2-B0.json
+Verified prior-stars-version-r1-B0.json
+{
+  "vc": 2,
+  "rows": [
+    3,
+    4,
+    9,
+    10,
+    12,
+    15
+  ],
+  "budget": 2,
+  "all_partial_samples": 62,
+  "exact_fit_certificate": true,
+  "global_orders_checked": 720,
+  "orders_succeeding_on_all_four": 0,
+  "private_sample_failures": [
+    [
+      [
+        7,
+        3
+      ],
+      180
+    ],
+    [
+      [
+        11,
+        11
+      ],
+      180
+    ],
+    [
+      [
+        13,
+        9
+      ],
+      180
+    ],
+    [
+      [
+        14,
+        10
+      ],
+      180
+    ]
+  ]
+}
+Verified shell separation on 40 points, shell=9, 16 * 8115800 < 130504920, maximizing k=[5]
+Verified zone examples, 63 fork nodes, 8775 labeled four-point samples and 4096 singleton weights
+Verified all 176 pentagon samples, priority budgets 2 and 3, and six block sizes
+Verified 38 certificates and the fixed-priority exhaustive check
